@@ -1,0 +1,23 @@
+{
+  "frozen": true,
+  "manifest_version": "v1",
+  "dataset": "data/stage5_v010_50_final",
+  "generator_version": "0.10.0",
+  "seed": 42,
+  "entity": "merchant_norm",
+  "assignment_source": "data/labels/splits_merchant.csv",
+  "assignment_method": "lossless ID-only projection of the existing frozen seed-42 assignment; no resampling",
+  "ratios_requested": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "entity_counts": {
+    "train": 30,
+    "validation": 6,
+    "test": 7
+  },
+  "entity_total": 43,
+  "source_assignment_sha256": "c46ade37b7da1a842086dac69ec0a52554afdcbde6b8560cc2d22cd0059e13b9",
+  "manifest_sha256": "1374a30d740c5ab2eac362f11eaa2706faa2a3f9faca6db3d634504fc012116d"
+}

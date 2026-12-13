@@ -1,0 +1,156 @@
+{
+  "source": "synthetic_validation",
+  "seed": 42,
+  "features": "word 1-2 + char_wb 3-5 + structural flags",
+  "families": {
+    "train": 28,
+    "validation": 6,
+    "test": 6
+  },
+  "n_train": 69362,
+  "n_validation": 14447,
+  "models": {
+    "ComplementNB_old": {
+      "precision": [
+        0.7785714285714286,
+        0.9377628858629785
+      ],
+      "recall": [
+        0.2725,
+        0.9929795425379331
+      ],
+      "f1": [
+        0.40370370370370373,
+        0.9645816528562
+      ],
+      "macro_f1": 0.6841426782799519,
+      "confusion_matrix": [
+        [
+          327,
+          873
+        ],
+        [
+          93,
+          13154
+        ]
+      ],
+      "support": [
+        1200,
+        13247
+      ],
+      "threshold": 0.5,
+      "threshold_max_negative_recall_positive_ge_095": [
+        0.32666666666666666,
+        0.6500000000000001
+      ]
+    },
+    "ComplementNB": {
+      "precision": [
+        0.995417048579285,
+        0.9914645103324349
+      ],
+      "recall": [
+        0.905,
+        0.9996225560504265
+      ],
+      "f1": [
+        0.9480576167612397,
+        0.9955268202834266
+      ],
+      "macro_f1": 0.9717922185223331,
+      "confusion_matrix": [
+        [
+          1086,
+          114
+        ],
+        [
+          5,
+          13242
+        ]
+      ],
+      "support": [
+        1200,
+        13247
+      ],
+      "threshold": 0.6000000000000001,
+      "threshold_max_negative_recall_positive_ge_095": [
+        0.9491666666666667,
+        0.9500000000000001
+      ]
+    },
+    "LogisticRegression": {
+      "precision": [
+        1.0,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        1.0
+      ],
+      "f1": [
+        1.0,
+        1.0
+      ],
+      "macro_f1": 1.0,
+      "confusion_matrix": [
+        [
+          1200,
+          0
+        ],
+        [
+          0,
+          13247
+        ]
+      ],
+      "support": [
+        1200,
+        13247
+      ],
+      "threshold": 0.5,
+      "threshold_max_negative_recall_positive_ge_095": [
+        1.0,
+        0.8500000000000001
+      ]
+    },
+    "LinearSVC": {
+      "precision": [
+        1.0,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        1.0
+      ],
+      "f1": [
+        1.0,
+        1.0
+      ],
+      "macro_f1": 1.0,
+      "confusion_matrix": [
+        [
+          1200,
+          0
+        ],
+        [
+          0,
+          13247
+        ]
+      ],
+      "support": [
+        1200,
+        13247
+      ],
+      "threshold": 0.9500000000000001,
+      "threshold_max_negative_recall_positive_ge_095": [
+        1.0,
+        0.9500000000000001
+      ]
+    }
+  },
+  "chosen_model": "LogisticRegression",
+  "chosen_threshold": 0.5,
+  "config_frozen": true,
+  "test_families_loaded": false,
+  "false_positive_negative_templates": [],
+  "git_commit": "9cf78bfe170cbad5f8137abb89acb0758de996fd"
+}

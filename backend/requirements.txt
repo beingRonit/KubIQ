@@ -1,0 +1,14 @@
+# Component snapshot only. Install from the repository-root requirements.txt.
+# Verified in the Phase 1 implementation environment (Python 3.14.7).
+fastapi==0.103.2
+starlette==0.27.0
+uvicorn==0.23.2
+pydantic==2.13.3
+httpx==0.28.1
+pytest==9.0.3
+# Required by Phase 8 Gmail OAuth token encryption at rest (Fernet).
+cryptography==46.0.7
+# Required by the integrated email-processing inference and financial-analytics categorization runtime.
+joblib==1.6.0
+numpy==2.5.5
+scikit-learn==1.9.1

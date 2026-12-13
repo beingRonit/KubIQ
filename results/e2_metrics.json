@@ -1,0 +1,446 @@
+{
+  "frozen": true,
+  "frozen_at": "2026-11-24T18:43:29.661064+00:00",
+  "source": "synthetic",
+  "headline_split": "validation",
+  "test_families_accessed": false,
+  "notes": [
+    "Amount and date are scored separately but share transaction-level extraction availability, so miss and all-email accuracy rates coincide.",
+    "Old-parser baseline not reliably reconstructed.",
+    "Failure causes not decidable from current template metadata are marked not determined."
+  ],
+  "metrics": {
+    "train": {
+      "clean": {
+        "amount": {
+          "n_txn_emails": 31562,
+          "n_extracted": 29676,
+          "extraction_miss_rate": 0.05975540206577534,
+          "correct_all": 29676,
+          "acc_over_all": 0.9402445979342247,
+          "correct_extracted": 29676,
+          "acc_given_extracted": 1.0
+        },
+        "date": {
+          "n_txn_emails": 31562,
+          "n_extracted": 29676,
+          "extraction_miss_rate": 0.05975540206577534,
+          "correct_all": 29676,
+          "acc_over_all": 0.9402445979342247,
+          "correct_extracted": 29676,
+          "acc_given_extracted": 1.0
+        },
+        "direction": {
+          "n_txn_emails": 31562,
+          "n_extracted": 29676,
+          "extraction_miss_rate": 0.05975540206577534,
+          "correct_all": 27657,
+          "acc_over_all": 0.8762752677270135,
+          "correct_extracted": 27657,
+          "acc_given_extracted": 0.9319652244237768
+        },
+        "merchant": {
+          "n_txn_emails": 31562,
+          "n_extracted": 28332,
+          "extraction_miss_rate": 0.10233825486344339,
+          "correct_all": 21057,
+          "acc_over_all": 0.6671630441670363,
+          "correct_extracted": 21057,
+          "acc_given_extracted": 0.7432232105040237
+        }
+      },
+      "moderate": {
+        "amount": {
+          "n_txn_emails": 21883,
+          "n_extracted": 20489,
+          "extraction_miss_rate": 0.06370241740163596,
+          "correct_all": 20489,
+          "acc_over_all": 0.936297582598364,
+          "correct_extracted": 20489,
+          "acc_given_extracted": 1.0
+        },
+        "date": {
+          "n_txn_emails": 21883,
+          "n_extracted": 20489,
+          "extraction_miss_rate": 0.06370241740163596,
+          "correct_all": 20489,
+          "acc_over_all": 0.936297582598364,
+          "correct_extracted": 20489,
+          "acc_given_extracted": 1.0
+        },
+        "direction": {
+          "n_txn_emails": 21883,
+          "n_extracted": 20489,
+          "extraction_miss_rate": 0.06370241740163596,
+          "correct_all": 19176,
+          "acc_over_all": 0.8762966686468948,
+          "correct_extracted": 19176,
+          "acc_given_extracted": 0.9359168334228123
+        },
+        "merchant": {
+          "n_txn_emails": 21883,
+          "n_extracted": 19925,
+          "extraction_miss_rate": 0.08947584883242699,
+          "correct_all": 11163,
+          "acc_over_all": 0.5101220125211351,
+          "correct_extracted": 11163,
+          "acc_given_extracted": 0.5602509410288582
+        }
+      },
+      "heavy": {
+        "amount": {
+          "n_txn_emails": 9376,
+          "n_extracted": 8462,
+          "extraction_miss_rate": 0.09748293515358364,
+          "correct_all": 8462,
+          "acc_over_all": 0.9025170648464164,
+          "correct_extracted": 8462,
+          "acc_given_extracted": 1.0
+        },
+        "date": {
+          "n_txn_emails": 9376,
+          "n_extracted": 8462,
+          "extraction_miss_rate": 0.09748293515358364,
+          "correct_all": 8462,
+          "acc_over_all": 0.9025170648464164,
+          "correct_extracted": 8462,
+          "acc_given_extracted": 1.0
+        },
+        "direction": {
+          "n_txn_emails": 9376,
+          "n_extracted": 8462,
+          "extraction_miss_rate": 0.09748293515358364,
+          "correct_all": 7897,
+          "acc_over_all": 0.8422568259385665,
+          "correct_extracted": 7897,
+          "acc_given_extracted": 0.9332309146773813
+        },
+        "merchant": {
+          "n_txn_emails": 9376,
+          "n_extracted": 8054,
+          "extraction_miss_rate": 0.1409982935153583,
+          "correct_all": 5909,
+          "acc_over_all": 0.6302261092150171,
+          "correct_extracted": 5909,
+          "acc_given_extracted": 0.7336727092128135
+        }
+      }
+    },
+    "validation": {
+      "clean": {
+        "amount": {
+          "n_txn_emails": 6618,
+          "n_extracted": 6403,
+          "extraction_miss_rate": 0.03248715624055609,
+          "correct_all": 6403,
+          "acc_over_all": 0.9675128437594439,
+          "correct_extracted": 6403,
+          "acc_given_extracted": 1.0
+        },
+        "date": {
+          "n_txn_emails": 6618,
+          "n_extracted": 6403,
+          "extraction_miss_rate": 0.03248715624055609,
+          "correct_all": 6403,
+          "acc_over_all": 0.9675128437594439,
+          "correct_extracted": 6403,
+          "acc_given_extracted": 1.0
+        },
+        "direction": {
+          "n_txn_emails": 6618,
+          "n_extracted": 6403,
+          "extraction_miss_rate": 0.03248715624055609,
+          "correct_all": 6143,
+          "acc_over_all": 0.9282260501662134,
+          "correct_extracted": 6143,
+          "acc_given_extracted": 0.9593940340465407
+        },
+        "merchant": {
+          "n_txn_emails": 6618,
+          "n_extracted": 5783,
+          "extraction_miss_rate": 0.1261710486551828,
+          "correct_all": 4080,
+          "acc_over_all": 0.6165004533091568,
+          "correct_extracted": 4080,
+          "acc_given_extracted": 0.7055161680788518
+        }
+      },
+      "moderate": {
+        "amount": {
+          "n_txn_emails": 4663,
+          "n_extracted": 4453,
+          "extraction_miss_rate": 0.04503538494531423,
+          "correct_all": 4453,
+          "acc_over_all": 0.9549646150546858,
+          "correct_extracted": 4453,
+          "acc_given_extracted": 1.0
+        },
+        "date": {
+          "n_txn_emails": 4663,
+          "n_extracted": 4453,
+          "extraction_miss_rate": 0.04503538494531423,
+          "correct_all": 4453,
+          "acc_over_all": 0.9549646150546858,
+          "correct_extracted": 4453,
+          "acc_given_extracted": 1.0
+        },
+        "direction": {
+          "n_txn_emails": 4663,
+          "n_extracted": 4453,
+          "extraction_miss_rate": 0.04503538494531423,
+          "correct_all": 4280,
+          "acc_over_all": 0.9178640360283079,
+          "correct_extracted": 4280,
+          "acc_given_extracted": 0.9611497866606782
+        },
+        "merchant": {
+          "n_txn_emails": 4663,
+          "n_extracted": 4198,
+          "extraction_miss_rate": 0.0997212095217671,
+          "correct_all": 2478,
+          "acc_over_all": 0.5314175423547073,
+          "correct_extracted": 2478,
+          "acc_given_extracted": 0.5902810862315389
+        }
+      },
+      "heavy": {
+        "amount": {
+          "n_txn_emails": 1966,
+          "n_extracted": 1816,
+          "extraction_miss_rate": 0.07629704984740593,
+          "correct_all": 1816,
+          "acc_over_all": 0.9237029501525941,
+          "correct_extracted": 1816,
+          "acc_given_extracted": 1.0
+        },
+        "date": {
+          "n_txn_emails": 1966,
+          "n_extracted": 1816,
+          "extraction_miss_rate": 0.07629704984740593,
+          "correct_all": 1816,
+          "acc_over_all": 0.9237029501525941,
+          "correct_extracted": 1816,
+          "acc_given_extracted": 1.0
+        },
+        "direction": {
+          "n_txn_emails": 1966,
+          "n_extracted": 1816,
+          "extraction_miss_rate": 0.07629704984740593,
+          "correct_all": 1741,
+          "acc_over_all": 0.8855544252288912,
+          "correct_extracted": 1741,
+          "acc_given_extracted": 0.9587004405286343
+        },
+        "merchant": {
+          "n_txn_emails": 1966,
+          "n_extracted": 1651,
+          "extraction_miss_rate": 0.16022380467955244,
+          "correct_all": 1113,
+          "acc_over_all": 0.5661241098677517,
+          "correct_extracted": 1113,
+          "acc_given_extracted": 0.6741368867353119
+        }
+      }
+    }
+  },
+  "merchant_extractability": {
+    "train": {
+      "clean": {
+        "n_extractable": 30366,
+        "n_unextractable": 1196,
+        "correct": 21057,
+        "fuzzy_correct": 21057,
+        "exact_rate": 0.6934400316143055,
+        "fuzzy_rate": 0.6934400316143055,
+        "extracted_not_exact": 7119
+      },
+      "moderate": {
+        "n_extractable": 20480,
+        "n_unextractable": 1403,
+        "correct": 10869,
+        "fuzzy_correct": 10869,
+        "exact_rate": 0.530712890625,
+        "fuzzy_rate": 0.530712890625,
+        "extracted_not_exact": 8173
+      },
+      "heavy": {
+        "n_extractable": 8940,
+        "n_unextractable": 436,
+        "correct": 5909,
+        "fuzzy_correct": 5909,
+        "exact_rate": 0.6609619686800895,
+        "fuzzy_rate": 0.6609619686800895,
+        "extracted_not_exact": 2041
+      }
+    },
+    "validation": {
+      "clean": {
+        "n_extractable": 5010,
+        "n_unextractable": 1608,
+        "correct": 4080,
+        "fuzzy_correct": 4080,
+        "exact_rate": 0.8143712574850299,
+        "fuzzy_rate": 0.8143712574850299,
+        "extracted_not_exact": 930
+      },
+      "moderate": {
+        "n_extractable": 3504,
+        "n_unextractable": 1159,
+        "correct": 2476,
+        "fuzzy_correct": 2476,
+        "exact_rate": 0.70662100456621,
+        "fuzzy_rate": 0.70662100456621,
+        "extracted_not_exact": 970
+      },
+      "heavy": {
+        "n_extractable": 1502,
+        "n_unextractable": 464,
+        "correct": 1113,
+        "fuzzy_correct": 1113,
+        "exact_rate": 0.741011984021305,
+        "fuzzy_rate": 0.741011984021305,
+        "extracted_not_exact": 311
+      }
+    }
+  },
+  "failure_categories_validation": {
+    "amount": {
+      "wrong regex": 0,
+      "wording not covered": 575,
+      "absent by design": 0,
+      "GT format mismatch": 0,
+      "noise-corrupted": 0,
+      "not a transaction": 0,
+      "not determined": 0
+    },
+    "date": {
+      "wrong regex": 0,
+      "wording not covered": 575,
+      "absent by design": 0,
+      "GT format mismatch": 0,
+      "noise-corrupted": 0,
+      "not a transaction": 0,
+      "not determined": 0
+    },
+    "direction": {
+      "wrong regex": 508,
+      "wording not covered": 575,
+      "absent by design": 0,
+      "GT format mismatch": 0,
+      "noise-corrupted": 0,
+      "not a transaction": 0,
+      "not determined": 0
+    },
+    "merchant": {
+      "wrong regex": 3961,
+      "wording not covered": 1615,
+      "absent by design": 0,
+      "GT format mismatch": 0,
+      "noise-corrupted": 0,
+      "not a transaction": 0,
+      "not determined": 0
+    }
+  },
+  "direction_validation_errors_top5": [
+    {
+      "template_id": "acmepay_salary_t2",
+      "errors": 419,
+      "examples": [
+        {
+          "noise": "clean",
+          "body_text": "Net pay ₹25,000 processed on 01-Jan-25. View your payslip in the portal."
+        },
+        {
+          "noise": "clean",
+          "body_text": "Net pay Rs 25,000.00 processed on 01-Jan-25. View your payslip in the portal."
+        },
+        {
+          "noise": "clean",
+          "body_text": "Net pay Rs 18,000.00 processed on 01/01/2025. View your payslip in the portal."
+        }
+      ],
+      "reason": "Template direction wording remains ambiguous to lexical rules; no single rule was verified to resolve half or more of this template errors."
+    },
+    {
+      "template_id": "quickloan_emi_t2",
+      "errors": 296,
+      "examples": [
+        {
+          "noise": "heavy",
+          "body_text": "<html><body><table width=\"100%\"><tr><td style=\"font-family:Arial\"><span style=\"color:#333\">We have received EMI INR 5,200.00 on 01/01/2025 against your lo</span></td></tr></table></body></html>"
+        },
+        {
+          "noise": "heavy",
+          "body_text": "<html><body><table width=\"100%\"><tr><td style=\"font-family:Arial\"><span style=\"color:#333\">We have recevied EMI Rs 5,200.00 on 4 Mar 2025 against your loan</span></td></tr></table>&nbsp;&nbsp;<img src=\"cid:logo\"></body></html>"
+        },
+        {
+          "noise": "heavy",
+          "body_text": "<html><body><table width=\"100%\"><tr><td style=\"font-family:Arial\"><span style=\"color:#333\">We have received EMI ₹8,800 on 06-Mar-25 against your lo</span></td></tr></table>&nbsp;&nbsp;<img src=\"cid:logo\"></body></html>"
+        }
+      ],
+      "reason": "Template direction wording remains ambiguous to lexical rules; no single rule was verified to resolve half or more of this template errors."
+    },
+    {
+      "template_id": "brightpower_paid_t1",
+      "errors": 146,
+      "examples": [
+        {
+          "noise": "clean",
+          "body_text": "Payment of Rs 1,339.00 received towards your electricity bill for January 2025 on 07-01-2025. Consumer no. XXXX4521."
+        },
+        {
+          "noise": "clean",
+          "body_text": "Payment of INR 1,334.00 received towards your electricity bill for January 2025 on 08-01-2025. Consumer no. XXXX4521."
+        },
+        {
+          "noise": "clean",
+          "body_text": "Payment of Rs.1,925.00 received towards your electricity bill for January 2025 on 12 Jan 2025. Consumer no. XXXX4521."
+        }
+      ],
+      "reason": "Template direction wording remains ambiguous to lexical rules; no single rule was verified to resolve half or more of this template errors."
+    },
+    {
+      "template_id": "cardcrest_purchase_t2",
+      "errors": 98,
+      "examples": [
+        {
+          "noise": "moderate",
+          "body_text": "INR  1,883.00  chraged  at  CAREPOINT  TECHNOLOGIES  PVT  LTD  on  22/01/2025.  Card  edning  XX3492.  Ref  603893046027\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe, click the link in your account setti"
+        },
+        {
+          "noise": "moderate",
+          "body_text": "₹4,692 chagred at MEALBOX on 27-Jan-25. Card ending XX2865. Ref 646658682425\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe, click the link in your a"
+        },
+        {
+          "noise": "moderate",
+          "body_text": "Rs.721.00  cahrged  at  MEALBOX  TECHNOLOGIES  PVT  LTD  on  02-Feb-25.  Card  ending  XX6126.  Ref  199152904391\n\nThis is an automated message. Please do not reply. Ter"
+        }
+      ],
+      "reason": "Template direction wording remains ambiguous to lexical rules; no single rule was verified to resolve half or more of this template errors."
+    },
+    {
+      "template_id": "tunesphere_renewal_t2",
+      "errors": 66,
+      "examples": [
+        {
+          "noise": "clean",
+          "body_text": "Payment of Rs.199.00 received for your plan on 02/01/2025."
+        },
+        {
+          "noise": "clean",
+          "body_text": "Payment of ₹149 received for your plan on 03-01-2025."
+        },
+        {
+          "noise": "clean",
+          "body_text": "Payment of ₹199 received for your plan on 7 Jan 2025."
+        }
+      ],
+      "reason": "Template direction wording remains ambiguous to lexical rules; no single rule was verified to resolve half or more of this template errors."
+    }
+  ],
+  "merchant_noise_body_diff_counts": {
+    "clean": 0,
+    "moderate": 2471,
+    "heavy": 955
+  }
+}

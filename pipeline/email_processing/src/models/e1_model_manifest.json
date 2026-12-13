@@ -1,0 +1,13 @@
+{
+  "active_model": "pipeline/email_processing/models/e1_v2.pkl",
+  "active_experiment": "E1_v2",
+  "historical_model": "pipeline/email_processing/models/e1.pkl",
+  "dataset_version": "0.10.0",
+  "split_path": "data/splits/e1_split_v2.csv",
+  "split_sha256": "0d78b59e2dde94f94181fbc2dfe6aaf707fd044f4adb26362c525805d7ea7b87",
+  "threshold": 0.4000000000000001,
+  "selected_on": "synthetic validation only",
+  "test_status": "complete; one-time evaluation",
+  "test_result_path": "results/e1_e2_v2_test_raw.json",
+  "test_lock": "results/e1_v2_test.lock"
+}

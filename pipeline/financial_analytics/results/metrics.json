@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "seed": 42,
+  "generator": {
+    "version": "fixture",
+    "n_users": null,
+    "n_sender_families": null
+  },
+  "real_data": {
+    "n_emails": null,
+    "n_owners": null,
+    "preliminary": null
+  },
+  "experiments": {
+    "E1": {
+      "synthetic_test": null,
+      "real_test": null
+    },
+    "E2": {
+      "synthetic_test": null,
+      "real_test": null
+    },
+    "E3": {
+      "synthetic_test": {
+        "chosen_model": "logreg",
+        "candidates": {
+          "logreg": {
+            "val_macro_f1": 0.0
+          },
+          "linsvm": {
+            "val_macro_f1": 0.0
+          }
+        },
+        "macro_f1": 0.0,
+        "per_class": {
+          "Groceries": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0,
+            "unreliable": true
+          },
+          "Food": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "unreliable": true
+          },
+          "Travel": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 5,
+            "unreliable": true
+          },
+          "Shopping": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 4,
+            "unreliable": true
+          },
+          "Utilities": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0,
+            "unreliable": true
+          },
+          "Subscriptions": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0,
+            "unreliable": true
+          },
+          "Health": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0,
+            "unreliable": true
+          },
+          "Other": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0,
+            "unreliable": true
+          },
+          "Transfer": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0,
+            "unreliable": true
+          }
+        },
+        "n_train": 71,
+        "n_val": 24,
+        "n_test": 11,
+        "unseen_merchants_only": true,
+        "n_samples": 11
+      },
+      "real_test": null
+    },
+    "E4": {
+      "synthetic_test": null
+    },
+    "E5": {
+      "synthetic_test": null
+    },
+    "E6": {
+      "synthetic_test": null
+    },
+    "E7": {
+      "synthetic_test": null
+    },
+    "E8": {
+      "synthetic_backtest": null
+    },
+    "E9": {
+      "synthetic_to_real_drop": null
+    },
+    "E10": {
+      "fleiss_kappa": null,
+      "n_emails": null
+    }
+  },
+  "limitations": []
+}

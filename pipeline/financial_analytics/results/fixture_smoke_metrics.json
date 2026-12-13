@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0",
+  "seed": 42,
+  "generator": {
+    "version": null,
+    "n_users": null,
+    "n_sender_families": null
+  },
+  "real_data": {
+    "n_emails": null,
+    "n_owners": null,
+    "preliminary": null
+  },
+  "experiments": {
+    "E1": {
+      "synthetic_test": null,
+      "real_test": null
+    },
+    "E2": {
+      "synthetic_test": null,
+      "real_test": null
+    },
+    "E3": {
+      "synthetic_test": null,
+      "real_test": null
+    },
+    "E4": {
+      "synthetic_test": null
+    },
+    "E5": {
+      "synthetic_test": {
+        "series_precision": 1.0,
+        "series_recall": 1.0,
+        "series_f1": 1.0,
+        "period_accuracy": 1.0,
+        "n_truth_series": 3,
+        "n_samples": 3
+      }
+    },
+    "E6": {
+      "synthetic_test": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "per_kind": {
+          "AMOUNT_SPIKE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1,
+            "unreliable": true
+          }
+        },
+        "n_truth_anomalies": 1,
+        "n_samples": 1
+      }
+    },
+    "E7": {
+      "synthetic_test": {
+        "pct": 0.25,
+        "window": 3,
+        "min_prior": 3,
+        "require_jump": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "n_injected": 1,
+        "unreliable": true,
+        "pct_tuned_on": "fixture (same data as eval; smoke test only)",
+        "n_samples": 1
+      }
+    },
+    "E8": {
+      "synthetic_backtest": {
+        "initial_window_months": 12,
+        "n_folds": {
+          "h1": 12,
+          "h3": 10
+        },
+        "unreliable": false,
+        "mase_scale": "in-sample one-step naive MAE",
+        "spec_models": [
+          "seasonal_naive",
+          "ets"
+        ],
+        "targets": {
+          "expense": {
+            "h1": {
+              "seasonal_naive": {
+                "mae_paise": 405165.25,
+                "rmse_paise": 1314854.4286670103,
+                "mase": 11.100186353420254,
+                "medae_paise": 28883.0
+              },
+              "ets": {
+                "mae_paise": 806158.6666666666,
+                "rmse_paise": 1396092.0079366786,
+                "mase": 11.815540272294994,
+                "medae_paise": 535514.5
+              },
+              "last_month": {
+                "mae_paise": 779934.5,
+                "rmse_paise": 1841843.715419507,
+                "mase": 12.105735768737112,
+                "medae_paise": 33943.0
+              },
+              "mean3": {
+                "mae_paise": 769160.3333333334,
+                "rmse_paise": 1494108.19299959,
+                "mase": 11.787243599499275,
+                "medae_paise": 57034.0
+              },
+              "recurring_aware": {
+                "mae_paise": 413527.8333333333,
+                "rmse_paise": 1298607.0846547466,
+                "mase": 11.039095526145788,
+                "medae_paise": 44601.0
+              },
+              "ets_beats_seasonal_naive": false
+            },
+            "h3": {
+              "seasonal_naive": {
+                "mae_paise": 479467.6,
+                "rmse_paise": 1440265.9901203667,
+                "mase": 12.880152681946853,
+                "medae_paise": 28883.0
+              },
+              "ets": {
+                "mae_paise": 945940.3,
+                "rmse_paise": 1540185.790246391,
+                "mase": 13.621285494896572,
+                "medae_paise": 625677.0
+              },
+              "last_month": {
+                "mae_paise": 925415.6,
+                "rmse_paise": 2003036.1037627354,
+                "mase": 14.154800174843533,
+                "medae_paise": 44260.5
+              },
+              "mean3": {
+                "mae_paise": 912933.3,
+                "rmse_paise": 1629488.0821185221,
+                "mase": 13.611712860512588,
+                "medae_paise": 54886.0
+              },
+              "recurring_aware": {
+                "mae_paise": 474563.1,
+                "rmse_paise": 1411325.6181134458,
+                "mase": 12.698017280963018,
+                "medae_paise": 34259.5
+              },
+              "ets_beats_seasonal_naive": false
+            }
+          },
+          "net": {
+            "h1": {
+              "seasonal_naive": {
+                "mae_paise": 869675.5833333334,
+                "rmse_paise": 1273474.7223974452,
+                "mase": 6.824267624038176,
+                "medae_paise": 585297.5
+              },
+              "ets": {
+                "mae_paise": 974867.0,
+                "rmse_paise": 1477202.4629629594,
+                "mase": 7.6150682821779325,
+                "medae_paise": 623360.5
+              },
+              "last_month": {
+                "mae_paise": 829934.5,
+                "rmse_paise": 1850387.4653786253,
+                "mase": 7.1315757284917005,
+                "medae_paise": 40446.5
+              },
+              "mean3": {
+                "mae_paise": 835827.0,
+                "rmse_paise": 1461491.3019658492,
+                "mase": 7.079505688900284,
+                "medae_paise": 263047.5
+              },
+              "recurring_aware": {
+                "mae_paise": 513527.8333333333,
+                "rmse_paise": 1324877.5642735823,
+                "mase": 6.8156956190588565,
+                "medae_paise": 60358.0
+              },
+              "ets_beats_seasonal_naive": false
+            },
+            "h3": {
+              "seasonal_naive": {
+                "mae_paise": 925506.4,
+                "rmse_paise": 1369713.7665575973,
+                "mase": 13.256655733898679,
+                "medae_paise": 585297.5
+              },
+              "ets": {
+                "mae_paise": 991280.3,
+                "rmse_paise": 1406640.9233415257,
+                "mase": 12.606287139239926,
+                "medae_paise": 652643.5
+              },
+              "last_month": {
+                "mae_paise": 865415.6,
+                "rmse_paise": 1873640.4865867412,
+                "mase": 12.155249865686446,
+                "medae_paise": 44260.5
+              },
+              "mean3": {
+                "mae_paise": 900737.7,
+                "rmse_paise": 1474147.4857578871,
+                "mase": 12.326398554745564,
+                "medae_paise": 270338.0
+              },
+              "recurring_aware": {
+                "mae_paise": 473798.7,
+                "rmse_paise": 1236110.367379588,
+                "mase": 11.629058765669836,
+                "medae_paise": 43845.0
+              },
+              "ets_beats_seasonal_naive": false
+            }
+          }
+        },
+        "n_samples": 12
+      }
+    },
+    "E9": {
+      "synthetic_to_real_drop": null
+    },
+    "E10": {
+      "fleiss_kappa": null,
+      "n_emails": null
+    }
+  },
+  "limitations": []
+}

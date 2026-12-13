@@ -1,0 +1,15 @@
+# Component snapshot only. Install from the repository-root requirements.txt.
+# Verified on CPython 3.14.7 (Windows).
+# Run Phase 2 split and generator tests plus split/GT validation scripts.
+# Direct and transitive dependencies are pinned to the environment that passed.
+pytest==9.0.3
+colorama==0.4.6
+iniconfig==2.3.0
+packaging==26.1
+pluggy==1.6.0
+pygments==2.20.0
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0

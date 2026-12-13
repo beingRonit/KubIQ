@@ -1,0 +1,23 @@
+{
+  "frozen": true,
+  "manifest_version": "v1",
+  "dataset": "data/stage5_v010_50_final",
+  "generator_version": "0.10.0",
+  "seed": 42,
+  "entity": "user_id",
+  "assignment_source": "data/labels/splits_user.csv",
+  "assignment_method": "lossless ID-only projection of the existing frozen seed-42 assignment; no resampling",
+  "ratios_requested": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "entity_counts": {
+    "train": 35,
+    "validation": 8,
+    "test": 7
+  },
+  "entity_total": 50,
+  "source_assignment_sha256": "b3f71fcb49dc5964eb9cce86e414d895100430114ddddda4ae9bd20789a73862",
+  "manifest_sha256": "e8366b689053463090be5645604eb1c1e791fad3ee613ad426027c5e1167c05c"
+}

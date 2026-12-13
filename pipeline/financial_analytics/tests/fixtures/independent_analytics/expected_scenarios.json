@@ -1,0 +1,61 @@
+{
+  "dataset": "KubIQ Independent Analytics Benchmark",
+  "version": "1.0",
+  "synthetic": true,
+  "profiles": [
+    {
+      "profile_id": "P01",
+      "expected_insights": [
+        "BILL_INCREASE"
+      ],
+      "description": "Electricity bill rises substantially after three stable bills."
+    },
+    {
+      "profile_id": "P02",
+      "expected_insights": [
+        "UNUSUAL_SPEND"
+      ],
+      "description": "An unusually large food transaction compared with prior food spending."
+    },
+    {
+      "profile_id": "P03",
+      "expected_insights": [
+        "UNUSUAL_SPEND"
+      ],
+      "description": "A high-value first transaction at a new merchant."
+    },
+    {
+      "profile_id": "P04",
+      "expected_insights": [
+        "UNUSUAL_SPEND"
+      ],
+      "description": "An extra subscription charge arrives unusually soon after the normal charge."
+    },
+    {
+      "profile_id": "P05",
+      "expected_insights": [
+        "POSSIBLY_CANCELLED"
+      ],
+      "description": "A previously monthly subscription has not appeared for an extended period."
+    },
+    {
+      "profile_id": "P06",
+      "expected_insights": [
+        "FORGOTTEN_SUBSCRIPTION"
+      ],
+      "description": "A subscription has accumulated six monthly charges."
+    },
+    {
+      "profile_id": "P07",
+      "expected_insights": [
+        "TOP_CATEGORY_SHIFT"
+      ],
+      "description": "Food spending increases by 75 percent between consecutive months."
+    },
+    {
+      "profile_id": "P08",
+      "expected_insights": [],
+      "description": "Stable income and ordinary expenses; no unusual event expected."
+    }
+  ]
+}

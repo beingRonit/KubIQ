@@ -1,0 +1,1018 @@
+{
+  "source": "synthetic train families only",
+  "family_failure_rates": {
+    "buyhub:amount": {
+      "failures": 17,
+      "total": 608,
+      "rate": 0.027960526315789474
+    },
+    "buyhub:date": {
+      "failures": 17,
+      "total": 608,
+      "rate": 0.027960526315789474
+    },
+    "buyhub:direction": {
+      "failures": 17,
+      "total": 608,
+      "rate": 0.027960526315789474
+    },
+    "buyhub:merchant": {
+      "failures": 608,
+      "total": 608,
+      "rate": 1.0
+    },
+    "cabgo:amount": {
+      "failures": 36,
+      "total": 796,
+      "rate": 0.04522613065326633
+    },
+    "cabgo:date": {
+      "failures": 36,
+      "total": 796,
+      "rate": 0.04522613065326633
+    },
+    "cabgo:direction": {
+      "failures": 36,
+      "total": 796,
+      "rate": 0.04522613065326633
+    },
+    "cabgo:merchant": {
+      "failures": 796,
+      "total": 796,
+      "rate": 1.0
+    },
+    "cloudplus:amount": {
+      "failures": 95,
+      "total": 182,
+      "rate": 0.521978021978022
+    },
+    "cloudplus:date": {
+      "failures": 95,
+      "total": 182,
+      "rate": 0.521978021978022
+    },
+    "cloudplus:direction": {
+      "failures": 177,
+      "total": 182,
+      "rate": 0.9725274725274725
+    },
+    "cloudplus:merchant": {
+      "failures": 182,
+      "total": 182,
+      "rate": 1.0
+    },
+    "dailybasket:amount": {
+      "failures": 38,
+      "total": 1361,
+      "rate": 0.027920646583394562
+    },
+    "dailybasket:date": {
+      "failures": 38,
+      "total": 1361,
+      "rate": 0.027920646583394562
+    },
+    "dailybasket:direction": {
+      "failures": 38,
+      "total": 1361,
+      "rate": 0.027920646583394562
+    },
+    "dailybasket:merchant": {
+      "failures": 1361,
+      "total": 1361,
+      "rate": 1.0
+    },
+    "exbank:amount": {
+      "failures": 175,
+      "total": 11234,
+      "rate": 0.015577710521630764
+    },
+    "exbank:date": {
+      "failures": 175,
+      "total": 11234,
+      "rate": 0.015577710521630764
+    },
+    "exbank:direction": {
+      "failures": 331,
+      "total": 11234,
+      "rate": 0.029464126758055903
+    },
+    "exbank:merchant": {
+      "failures": 9846,
+      "total": 11234,
+      "rate": 0.8764465016912942
+    },
+    "festivemarket:merchant": {
+      "failures": 70,
+      "total": 70,
+      "rate": 1.0
+    },
+    "foodie:amount": {
+      "failures": 43,
+      "total": 2836,
+      "rate": 0.015162200282087448
+    },
+    "foodie:date": {
+      "failures": 43,
+      "total": 2836,
+      "rate": 0.015162200282087448
+    },
+    "foodie:direction": {
+      "failures": 43,
+      "total": 2836,
+      "rate": 0.015162200282087448
+    },
+    "foodie:merchant": {
+      "failures": 2836,
+      "total": 2836,
+      "rate": 1.0
+    },
+    "homeharbor:amount": {
+      "failures": 20,
+      "total": 581,
+      "rate": 0.03442340791738382
+    },
+    "homeharbor:date": {
+      "failures": 20,
+      "total": 581,
+      "rate": 0.03442340791738382
+    },
+    "homeharbor:direction": {
+      "failures": 20,
+      "total": 581,
+      "rate": 0.03442340791738382
+    },
+    "homeharbor:merchant": {
+      "failures": 581,
+      "total": 581,
+      "rate": 1.0
+    },
+    "mealbox:amount": {
+      "failures": 80,
+      "total": 2974,
+      "rate": 0.026899798251513115
+    },
+    "mealbox:date": {
+      "failures": 80,
+      "total": 2974,
+      "rate": 0.026899798251513115
+    },
+    "mealbox:direction": {
+      "failures": 80,
+      "total": 2974,
+      "rate": 0.026899798251513115
+    },
+    "mealbox:merchant": {
+      "failures": 2974,
+      "total": 2974,
+      "rate": 1.0
+    },
+    "megastore:amount": {
+      "failures": 18,
+      "total": 570,
+      "rate": 0.031578947368421054
+    },
+    "megastore:date": {
+      "failures": 18,
+      "total": 570,
+      "rate": 0.031578947368421054
+    },
+    "megastore:direction": {
+      "failures": 18,
+      "total": 570,
+      "rate": 0.031578947368421054
+    },
+    "megastore:merchant": {
+      "failures": 570,
+      "total": 570,
+      "rate": 1.0
+    },
+    "metrogrid:direction": {
+      "failures": 174,
+      "total": 333,
+      "rate": 0.5225225225225225
+    },
+    "metrogrid:merchant": {
+      "failures": 333,
+      "total": 333,
+      "rate": 1.0
+    },
+    "netconnect:direction": {
+      "failures": 103,
+      "total": 207,
+      "rate": 0.4975845410628019
+    },
+    "netconnect:merchant": {
+      "failures": 207,
+      "total": 207,
+      "rate": 1.0
+    },
+    "northstarbank:amount": {
+      "failures": 332,
+      "total": 11004,
+      "rate": 0.030170846964740095
+    },
+    "northstarbank:date": {
+      "failures": 332,
+      "total": 11004,
+      "rate": 0.030170846964740095
+    },
+    "northstarbank:direction": {
+      "failures": 332,
+      "total": 11004,
+      "rate": 0.030170846964740095
+    },
+    "northstarbank:merchant": {
+      "failures": 3382,
+      "total": 11004,
+      "rate": 0.30734278444202107
+    },
+    "novamarket:amount": {
+      "failures": 3,
+      "total": 50,
+      "rate": 0.06
+    },
+    "novamarket:date": {
+      "failures": 3,
+      "total": 50,
+      "rate": 0.06
+    },
+    "novamarket:direction": {
+      "failures": 3,
+      "total": 50,
+      "rate": 0.06
+    },
+    "novamarket:merchant": {
+      "failures": 50,
+      "total": 50,
+      "rate": 1.0
+    },
+    "pantrylane:amount": {
+      "failures": 44,
+      "total": 1387,
+      "rate": 0.03172314347512617
+    },
+    "pantrylane:date": {
+      "failures": 44,
+      "total": 1387,
+      "rate": 0.03172314347512617
+    },
+    "pantrylane:direction": {
+      "failures": 44,
+      "total": 1387,
+      "rate": 0.03172314347512617
+    },
+    "pantrylane:merchant": {
+      "failures": 1387,
+      "total": 1387,
+      "rate": 1.0
+    },
+    "paywave:amount": {
+      "failures": 3736,
+      "total": 7502,
+      "rate": 0.498000533191149
+    },
+    "paywave:date": {
+      "failures": 3736,
+      "total": 7502,
+      "rate": 0.498000533191149
+    },
+    "paywave:direction": {
+      "failures": 3736,
+      "total": 7502,
+      "rate": 0.498000533191149
+    },
+    "paywave:merchant": {
+      "failures": 4584,
+      "total": 7502,
+      "rate": 0.6110370567848574
+    },
+    "quartertel:direction": {
+      "failures": 186,
+      "total": 427,
+      "rate": 0.43559718969555034
+    },
+    "quartertel:merchant": {
+      "failures": 427,
+      "total": 427,
+      "rate": 1.0
+    },
+    "railnest:amount": {
+      "failures": 24,
+      "total": 803,
+      "rate": 0.029887920298879204
+    },
+    "railnest:date": {
+      "failures": 24,
+      "total": 803,
+      "rate": 0.029887920298879204
+    },
+    "railnest:direction": {
+      "failures": 24,
+      "total": 803,
+      "rate": 0.029887920298879204
+    },
+    "railnest:merchant": {
+      "failures": 803,
+      "total": 803,
+      "rate": 1.0
+    },
+    "readcloud:amount": {
+      "failures": 109,
+      "total": 220,
+      "rate": 0.4954545454545455
+    },
+    "readcloud:date": {
+      "failures": 109,
+      "total": 220,
+      "rate": 0.4954545454545455
+    },
+    "readcloud:direction": {
+      "failures": 220,
+      "total": 220,
+      "rate": 1.0
+    },
+    "readcloud:merchant": {
+      "failures": 220,
+      "total": 220,
+      "rate": 1.0
+    },
+    "rideflow:amount": {
+      "failures": 28,
+      "total": 765,
+      "rate": 0.036601307189542485
+    },
+    "rideflow:date": {
+      "failures": 28,
+      "total": 765,
+      "rate": 0.036601307189542485
+    },
+    "rideflow:direction": {
+      "failures": 28,
+      "total": 765,
+      "rate": 0.036601307189542485
+    },
+    "rideflow:merchant": {
+      "failures": 765,
+      "total": 765,
+      "rate": 1.0
+    },
+    "riverbank:amount": {
+      "failures": 305,
+      "total": 9704,
+      "rate": 0.03143033800494641
+    },
+    "riverbank:date": {
+      "failures": 305,
+      "total": 9704,
+      "rate": 0.03143033800494641
+    },
+    "riverbank:direction": {
+      "failures": 305,
+      "total": 9704,
+      "rate": 0.03143033800494641
+    },
+    "riverbank:merchant": {
+      "failures": 3150,
+      "total": 9704,
+      "rate": 0.3246084089035449
+    },
+    "shopnest:amount": {
+      "failures": 51,
+      "total": 642,
+      "rate": 0.0794392523364486
+    },
+    "shopnest:date": {
+      "failures": 51,
+      "total": 642,
+      "rate": 0.0794392523364486
+    },
+    "shopnest:direction": {
+      "failures": 51,
+      "total": 642,
+      "rate": 0.0794392523364486
+    },
+    "shopnest:merchant": {
+      "failures": 642,
+      "total": 642,
+      "rate": 1.0
+    },
+    "skyroute:amount": {
+      "failures": 31,
+      "total": 807,
+      "rate": 0.03841387856257745
+    },
+    "skyroute:date": {
+      "failures": 31,
+      "total": 807,
+      "rate": 0.03841387856257745
+    },
+    "skyroute:direction": {
+      "failures": 31,
+      "total": 807,
+      "rate": 0.03841387856257745
+    },
+    "skyroute:merchant": {
+      "failures": 807,
+      "total": 807,
+      "rate": 1.0
+    },
+    "streambox:amount": {
+      "failures": 270,
+      "total": 270,
+      "rate": 1.0
+    },
+    "streambox:date": {
+      "failures": 270,
+      "total": 270,
+      "rate": 1.0
+    },
+    "streambox:direction": {
+      "failures": 270,
+      "total": 270,
+      "rate": 1.0
+    },
+    "streambox:merchant": {
+      "failures": 270,
+      "total": 270,
+      "rate": 1.0
+    },
+    "sureharbor:direction": {
+      "failures": 636,
+      "total": 1300,
+      "rate": 0.48923076923076925
+    },
+    "sureharbor:merchant": {
+      "failures": 1300,
+      "total": 1300,
+      "rate": 1.0
+    },
+    "telestar:direction": {
+      "failures": 104,
+      "total": 199,
+      "rate": 0.5226130653266332
+    },
+    "telestar:merchant": {
+      "failures": 199,
+      "total": 199,
+      "rate": 1.0
+    },
+    "triptrail:amount": {
+      "failures": 22,
+      "total": 789,
+      "rate": 0.02788339670468948
+    },
+    "triptrail:date": {
+      "failures": 22,
+      "total": 789,
+      "rate": 0.02788339670468948
+    },
+    "triptrail:direction": {
+      "failures": 22,
+      "total": 789,
+      "rate": 0.02788339670468948
+    },
+    "triptrail:merchant": {
+      "failures": 789,
+      "total": 789,
+      "rate": 1.0
+    },
+    "weekstream:amount": {
+      "failures": 2647,
+      "total": 5200,
+      "rate": 0.5090384615384616
+    },
+    "weekstream:date": {
+      "failures": 2647,
+      "total": 5200,
+      "rate": 0.5090384615384616
+    },
+    "weekstream:direction": {
+      "failures": 5145,
+      "total": 5200,
+      "rate": 0.989423076923077
+    },
+    "weekstream:merchant": {
+      "failures": 5200,
+      "total": 5200,
+      "rate": 1.0
+    }
+  },
+  "top_templates": {
+    "direction": [
+      {
+        "template_id": "cloudplus_renewal_t1",
+        "failure_rate": 1.0,
+        "failures": 95,
+        "total": 95,
+        "examples": [
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": null,
+            "body_text": "Your subscription was renewed on 2 Jan 2025. Amount charged: Rs 199.00."
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": null,
+            "body_text": "Your subscription was reenwed on 05/01/2025. Amount charged: Rs 299.00.\n\nThis is an automated message. Please do not reply. Terms and co"
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": null,
+            "body_text": "Your subscription was renewed on 6 Jan 2025. Amount charged: ₹149.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubsc"
+          }
+        ]
+      },
+      {
+        "template_id": "exbank_self_transfer_t1",
+        "failure_rate": 1.0,
+        "failures": 175,
+        "total": 175,
+        "examples": [
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": null,
+            "body_text": "Transfer of Rs.4,201.00 between your own accounts completed on 09-Jan-25. Ref 745752725867"
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": null,
+            "body_text": "Transfer of ₹3,127 between your own accounts completed on 10-01-2025. Ref 155231527804\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt "
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": null,
+            "body_text": "Transfer of ₹5,107 between your own accounts completed on 18 Jan 2025. Ref 134265821825"
+          }
+        ]
+      },
+      {
+        "template_id": "exbank_self_transfer_t2",
+        "failure_rate": 1.0,
+        "failures": 156,
+        "total": 156,
+        "examples": [
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": "CREDIT",
+            "body_text": "Your account transfer of ₹10,990 was completed on 02-Jan-25. Ref 840797190553. This is not a purchase."
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": "CREDIT",
+            "body_text": "Your account transfer of ₹13,107 was completed on 06/01/2025. Ref 569410717370. This is not a purchase."
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": "CREDIT",
+            "body_text": "Your account transfer of ₹14,672 was completed on 08-01-2025. Ref 234632709098. This is not a purchase."
+          }
+        ]
+      },
+      {
+        "template_id": "metrogrid_paid_t1",
+        "failure_rate": 1.0,
+        "failures": 174,
+        "total": 174,
+        "examples": [
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": "CREDIT",
+            "body_text": "Payment of ₹880 reecived on 07/01/2025 for January 2025. Ref 345503052322\n\nThis is an automated message. Please do not rep"
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": "CREDIT",
+            "body_text": "Payment of Rs 2,087.00 received on 09-01-2025 for January 2025. Ref 615635468750\n\nThis is an automated message. Please do n"
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": "CREDIT",
+            "body_text": "Payment of ₹1,265 received on 11/01/2025 for January 2025. Ref 995991955520\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictio"
+          }
+        ]
+      },
+      {
+        "template_id": "netconnect_paid_t1",
+        "failure_rate": 1.0,
+        "failures": 103,
+        "total": 103,
+        "examples": [
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": "CREDIT",
+            "body_text": "Payment of ₹817 received on 12-Jan-25 for January 2025. Ref 411637634211\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pv"
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": "CREDIT",
+            "body_text": "Payment of ₹1,624 received on 13 Jan 2025 for January 2025. Ref 871964152199"
+          },
+          {
+            "field": "direction",
+            "expected": "DEBIT",
+            "actual": "CREDIT",
+            "body_text": "Payment of ₹1,478 received on 07/02/2025 for February 2025. Ref 414904625494"
+          }
+        ]
+      }
+    ],
+    "merchant": [
+      {
+        "template_id": "buyhub_receipt_t1",
+        "failure_rate": 1.0,
+        "failures": 279,
+        "total": 279,
+        "examples": [
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": null,
+            "body_text": "Your order #20977618 was completed on 02/01/2025. Amount paid: ₹5,920. Payment successful. Ref 359938100853"
+          },
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": "UNSUBS",
+            "body_text": "Your order #63654131 was completed on 02-Jan-25. Amount paid: INR 7,660.00. Payment successful. Ref 157799561624\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubs"
+          },
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": null,
+            "body_text": "<html><body><table width=\"100%\"><tr><td style=\"font-family:Arial\"><span style=\"color:#333\">Your order #41174587 was completed on 04-01-2025. Amount paid: INR 3,200.00. Payment successful. </span></td></tr></table>&nbsp;&nbsp;<img src=\"cid:logo\"></body></html>"
+          }
+        ]
+      },
+      {
+        "template_id": "buyhub_receipt_t2",
+        "failure_rate": 1.0,
+        "failures": 252,
+        "total": 252,
+        "examples": [
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": null,
+            "body_text": "Thank you for using BuyHub. Total amount: Rs.6,348.00 on 05-Jan-25. Order reference: 77362972. Payment ref: 280739433231"
+          },
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": null,
+            "body_text": "Thank  you  for  using  BuyHub.  Total  amount:  ₹4,997  on  10-Jan-25.  Order  reference:  17042156.  Payment  ref:  827151845012\n\nThis is an automated message. Please do not reply. Terms and conditions ap"
+          },
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": "UNSUBSC",
+            "body_text": "Thank you for using BuyHub. Total amuont: ₹668 on 11-Jan-25. Order reference: 65419117. Payment ref: 388017922367\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubsc"
+          }
+        ]
+      },
+      {
+        "template_id": "buyhub_refund_t1",
+        "failure_rate": 1.0,
+        "failures": 36,
+        "total": 36,
+        "examples": [
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": null,
+            "body_text": "Your refund of INR 668.00 was processed on 16/01/2025. Order reference: 38423838."
+          }
+        ]
+      },
+      {
+        "template_id": "buyhub_refund_t2",
+        "failure_rate": 1.0,
+        "failures": 41,
+        "total": 41,
+        "examples": [
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": "UNSUBSCRIBE",
+            "body_text": "We have processed a refund of Rs 3,487.00 on 9 Feb 2025 for your returend order.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe, click the link in your account sett"
+          },
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": null,
+            "body_text": "We have processed a refund of Rs.5,602.00 on 17/02/2025 for your returned order."
+          },
+          {
+            "field": "merchant",
+            "expected": "BUYHUB",
+            "actual": "UNSUBSCRIBE",
+            "body_text": "We have processed a refund of ₹7,926 on 27-Feb-25 for your returned order.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe, click the link in your"
+          }
+        ]
+      },
+      {
+        "template_id": "cabgo_receipt_t1",
+        "failure_rate": 1.0,
+        "failures": 370,
+        "total": 370,
+        "examples": [
+          {
+            "field": "merchant",
+            "expected": "CABGO",
+            "actual": null,
+            "body_text": "Thanks for riding with CabGo! Trip on 4 Jan 2025. Total fare INR 141.00 paid via UPI."
+          },
+          {
+            "field": "merchant",
+            "expected": "CABGO",
+            "actual": null,
+            "body_text": "Thanks for riding with CabGo! Trip on 5 Jan 2025. Total fare ₹349 paid via UPI."
+          },
+          {
+            "field": "merchant",
+            "expected": "CABGO",
+            "actual": null,
+            "body_text": "Thanks for riding with CabGo! Trip on 06-Jan-25. Total fare Rs 567.00 paid via UPI.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To u"
+          }
+        ]
+      }
+    ],
+    "amount": [
+      {
+        "template_id": "cloudplus_renewal_t1",
+        "failure_rate": 1.0,
+        "failures": 95,
+        "total": 95,
+        "examples": [
+          {
+            "field": "amount",
+            "expected": 19900,
+            "actual": null,
+            "body_text": "Your subscription was renewed on 2 Jan 2025. Amount charged: Rs 199.00."
+          },
+          {
+            "field": "amount",
+            "expected": 29900,
+            "actual": null,
+            "body_text": "Your subscription was reenwed on 05/01/2025. Amount charged: Rs 299.00.\n\nThis is an automated message. Please do not reply. Terms and co"
+          },
+          {
+            "field": "amount",
+            "expected": 14900,
+            "actual": null,
+            "body_text": "Your subscription was renewed on 6 Jan 2025. Amount charged: ₹149.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubsc"
+          }
+        ]
+      },
+      {
+        "template_id": "exbank_self_transfer_t1",
+        "failure_rate": 1.0,
+        "failures": 175,
+        "total": 175,
+        "examples": [
+          {
+            "field": "amount",
+            "expected": 420100,
+            "actual": null,
+            "body_text": "Transfer of Rs.4,201.00 between your own accounts completed on 09-Jan-25. Ref 745752725867"
+          },
+          {
+            "field": "amount",
+            "expected": 312700,
+            "actual": null,
+            "body_text": "Transfer of ₹3,127 between your own accounts completed on 10-01-2025. Ref 155231527804\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt "
+          },
+          {
+            "field": "amount",
+            "expected": 510700,
+            "actual": null,
+            "body_text": "Transfer of ₹5,107 between your own accounts completed on 18 Jan 2025. Ref 134265821825"
+          }
+        ]
+      },
+      {
+        "template_id": "northstarbank_self_transfer_t1",
+        "failure_rate": 1.0,
+        "failures": 160,
+        "total": 160,
+        "examples": [
+          {
+            "field": "amount",
+            "expected": 1412900,
+            "actual": null,
+            "body_text": "<html><body><table width=\"100%\"><tr><td style=\"font-family:Arial\"><span style=\"color:#333\">Northstar Bank: ₹14,129 transferred between your accounts on 2 Jan 2025. Ref 38</span></td></tr></table></body></html>"
+          },
+          {
+            "field": "amount",
+            "expected": 77000,
+            "actual": null,
+            "body_text": "Northstar Bank: Rs 770.00 transferred between your accounts on 05-Jan-25. Ref 729512339627"
+          },
+          {
+            "field": "amount",
+            "expected": 605000,
+            "actual": null,
+            "body_text": "Northstar Bank: INR 6,050.00 transferred between your accounts on 12 Jan 2025. Ref 485674240719\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To"
+          }
+        ]
+      },
+      {
+        "template_id": "northstarbank_self_transfer_t2",
+        "failure_rate": 1.0,
+        "failures": 172,
+        "total": 172,
+        "examples": [
+          {
+            "field": "amount",
+            "expected": 687400,
+            "actual": null,
+            "body_text": "<html><body><table width=\"100%\"><tr><td style=\"font-family:Arial\"><span style=\"color:#333\">Your transfer of Rs 6,874.00 completed on 02-Jan-25 at Northstar Bank. Ref 857896</span></td></tr></table></body></html>"
+          },
+          {
+            "field": "amount",
+            "expected": 904100,
+            "actual": null,
+            "body_text": "Your transfer of Rs 9,041.00 completed on 6 Jan 2025 at Northstar Bank. Ref 120180340856"
+          },
+          {
+            "field": "amount",
+            "expected": 1407000,
+            "actual": null,
+            "body_text": "Your transfer of Rs 14,070.00 completed on 08-Jan-25 at Northstar Bank. Ref 453341451811"
+          }
+        ]
+      },
+      {
+        "template_id": "paywave_sent_t2",
+        "failure_rate": 1.0,
+        "failures": 3736,
+        "total": 3736,
+        "examples": [
+          {
+            "field": "amount",
+            "expected": 48400,
+            "actual": null,
+            "body_text": "PayWave: ₹484 sent to TRIPTRAIL on 01-01-2025. Ref 426105196295.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd."
+          },
+          {
+            "field": "amount",
+            "expected": 108800,
+            "actual": null,
+            "body_text": "PayWave: Rs 1,088.00 sent to DAILYBASKET PVT LTD on 01/01/2025. Ref 853825755132."
+          },
+          {
+            "field": "amount",
+            "expected": 82700,
+            "actual": null,
+            "body_text": "PayWave: INR 827.00 sent to MEALBOX PVT LTD on 1 Jan 2025. Ref 225958910799.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe, click the link in your account sett"
+          }
+        ]
+      }
+    ],
+    "date": [
+      {
+        "template_id": "cloudplus_renewal_t1",
+        "failure_rate": 1.0,
+        "failures": 95,
+        "total": 95,
+        "examples": [
+          {
+            "field": "date",
+            "expected": "2025-01-02",
+            "actual": null,
+            "body_text": "Your subscription was renewed on 2 Jan 2025. Amount charged: Rs 199.00."
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-05",
+            "actual": null,
+            "body_text": "Your subscription was reenwed on 05/01/2025. Amount charged: Rs 299.00.\n\nThis is an automated message. Please do not reply. Terms and co"
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-06",
+            "actual": null,
+            "body_text": "Your subscription was renewed on 6 Jan 2025. Amount charged: ₹149.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubsc"
+          }
+        ]
+      },
+      {
+        "template_id": "exbank_self_transfer_t1",
+        "failure_rate": 1.0,
+        "failures": 175,
+        "total": 175,
+        "examples": [
+          {
+            "field": "date",
+            "expected": "2025-01-09",
+            "actual": null,
+            "body_text": "Transfer of Rs.4,201.00 between your own accounts completed on 09-Jan-25. Ref 745752725867"
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-10",
+            "actual": null,
+            "body_text": "Transfer of ₹3,127 between your own accounts completed on 10-01-2025. Ref 155231527804\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt "
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-18",
+            "actual": null,
+            "body_text": "Transfer of ₹5,107 between your own accounts completed on 18 Jan 2025. Ref 134265821825"
+          }
+        ]
+      },
+      {
+        "template_id": "northstarbank_self_transfer_t1",
+        "failure_rate": 1.0,
+        "failures": 160,
+        "total": 160,
+        "examples": [
+          {
+            "field": "date",
+            "expected": "2025-01-02",
+            "actual": null,
+            "body_text": "<html><body><table width=\"100%\"><tr><td style=\"font-family:Arial\"><span style=\"color:#333\">Northstar Bank: ₹14,129 transferred between your accounts on 2 Jan 2025. Ref 38</span></td></tr></table></body></html>"
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-05",
+            "actual": null,
+            "body_text": "Northstar Bank: Rs 770.00 transferred between your accounts on 05-Jan-25. Ref 729512339627"
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-12",
+            "actual": null,
+            "body_text": "Northstar Bank: INR 6,050.00 transferred between your accounts on 12 Jan 2025. Ref 485674240719\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To"
+          }
+        ]
+      },
+      {
+        "template_id": "northstarbank_self_transfer_t2",
+        "failure_rate": 1.0,
+        "failures": 172,
+        "total": 172,
+        "examples": [
+          {
+            "field": "date",
+            "expected": "2025-01-02",
+            "actual": null,
+            "body_text": "<html><body><table width=\"100%\"><tr><td style=\"font-family:Arial\"><span style=\"color:#333\">Your transfer of Rs 6,874.00 completed on 02-Jan-25 at Northstar Bank. Ref 857896</span></td></tr></table></body></html>"
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-06",
+            "actual": null,
+            "body_text": "Your transfer of Rs 9,041.00 completed on 6 Jan 2025 at Northstar Bank. Ref 120180340856"
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-08",
+            "actual": null,
+            "body_text": "Your transfer of Rs 14,070.00 completed on 08-Jan-25 at Northstar Bank. Ref 453341451811"
+          }
+        ]
+      },
+      {
+        "template_id": "paywave_sent_t2",
+        "failure_rate": 1.0,
+        "failures": 3736,
+        "total": 3736,
+        "examples": [
+          {
+            "field": "date",
+            "expected": "2025-01-01",
+            "actual": null,
+            "body_text": "PayWave: ₹484 sent to TRIPTRAIL on 01-01-2025. Ref 426105196295.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd."
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-01",
+            "actual": null,
+            "body_text": "PayWave: Rs 1,088.00 sent to DAILYBASKET PVT LTD on 01/01/2025. Ref 853825755132."
+          },
+          {
+            "field": "date",
+            "expected": "2025-01-01",
+            "actual": null,
+            "body_text": "PayWave: INR 827.00 sent to MEALBOX PVT LTD on 1 Jan 2025. Ref 225958910799.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe, click the link in your account sett"
+          }
+        ]
+      }
+    ]
+  }
+}

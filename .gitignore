@@ -1,0 +1,71 @@
+# ---- Python environments, bytecode and caches ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ---- Node / frontend build artifacts ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.vite/
+
+# ---- Local environment and secrets ---
+.env
+.env.*
+!.env.example
+*.mbox
+*.eml
+token*.json
+credentials*.json
+*.pickle
+
+# ---- Local runtime SQLite database and transient sidecars ----
+# The working database is local runtime state: it holds session rows and a
+# legacy sender-domain value inside immutable stored records. It is kept on
+# disk and is not published. Schema migrations recreate an empty database.
+data/databases/*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.sqlite3-bak-*
+*.restored.sqlite3
+data/backups/
+/backups/
+
+# ---- Historical evaluation fixtures (kept locally, not published) ---
+# 39 verified snapshot folders, about 640 MB. The canonical datasets live in
+# data/email_processing/synthetic/ and are not affected by this rule.
+data/email_processing/evaluation_fixtures/
+
+# ---- Unused duplicate mascot source ----
+# frontend/public/kubi/ is the copy the app serves; frontend/Kubi/ is an
+# unreferenced copy kept on disk locally only.
+frontend/Kubi/
+
+# ---- Test init duplicates ---
+_test_init/
+_test_init2/
+
+# ---- Data labels historical backups ---
+data/labels/*.pre_stage5
+
+# ---- Internal audit and README preparation files (not for Git) ----
+Prepare_KubIQ_README_Brief.md
+audit_report.md
+audit_sizes.py
+
+# ---- Editor / OS noise ---
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+.ipynb_checkpoints/

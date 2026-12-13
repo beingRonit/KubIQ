@@ -1,0 +1,3 @@
+# Component snapshot only. Install from the repository-root requirements.txt.
+# Required by email processing HTML/plain-text readers.
+beautifulsoup4==4.12.3

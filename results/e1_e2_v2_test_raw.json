@@ -1,0 +1,750 @@
+{
+  "source": "synthetic_test",
+  "experiment": "E1_E2_v2",
+  "test_run": 1,
+  "dataset_version": "0.10.0",
+  "split_sha256": "0d78b59e2dde94f94181fbc2dfe6aaf707fd044f4adb26362c525805d7ea7b87",
+  "seed": 42,
+  "model": "LinearSVC",
+  "threshold": 0.4000000000000001,
+  "e1": {
+    "standard_test": {
+      "precision": [
+        1.0,
+        0.9996778350515464
+      ],
+      "recall": [
+        0.9966666666666667,
+        1.0
+      ],
+      "f1": [
+        0.998330550918197,
+        0.9998388915740293
+      ],
+      "macro_f1": 0.9990847212461131,
+      "confusion_matrix": [
+        [
+          1196,
+          4
+        ],
+        [
+          0,
+          12412
+        ]
+      ],
+      "support": [
+        1200,
+        12412
+      ]
+    },
+    "heavy_noise_test": {
+      "precision": [
+        1.0,
+        0.9979177511712649
+      ],
+      "recall": [
+        0.9788359788359788,
+        1.0
+      ],
+      "f1": [
+        0.9893048128342246,
+        0.9989577905158937
+      ],
+      "macro_f1": 0.9941313016750591,
+      "confusion_matrix": [
+        [
+          185,
+          4
+        ],
+        [
+          0,
+          1917
+        ]
+      ],
+      "support": [
+        189,
+        1917
+      ]
+    },
+    "test_n": 13612,
+    "heavy_noise_n": 2106,
+    "families": 6,
+    "heavy_noise_families": 6
+  },
+  "e2": {
+    "standard": {
+      "amount_paise": {
+        "support": 12412,
+        "absent_by_design": 0,
+        "correct": 12203,
+        "false_positive": 0,
+        "missed": 209,
+        "precision": 1.0,
+        "recall": 0.9831614566548501,
+        "f1": 0.9915092423319114
+      },
+      "txn_date": {
+        "support": 12412,
+        "absent_by_design": 0,
+        "correct": 12203,
+        "false_positive": 0,
+        "missed": 209,
+        "precision": 1.0,
+        "recall": 0.9831614566548501,
+        "f1": 0.9915092423319114
+      },
+      "direction": {
+        "support": 12412,
+        "absent_by_design": 0,
+        "correct": 11953,
+        "false_positive": 250,
+        "missed": 459,
+        "precision": 0.979513234450545,
+        "recall": 0.9630196583951015,
+        "f1": 0.9711964249441397
+      },
+      "merchant_norm": {
+        "support": 12412,
+        "absent_by_design": 0,
+        "correct": 8616,
+        "false_positive": 3063,
+        "missed": 3796,
+        "precision": 0.7377343950680709,
+        "recall": 0.6941669352239768,
+        "f1": 0.7152878668382383
+      },
+      "reference_id": {
+        "support": 11310,
+        "absent_by_design": 1102,
+        "correct": 8638,
+        "false_positive": 1172,
+        "missed": 2672,
+        "precision": 0.8805300713557594,
+        "recall": 0.7637488947833776,
+        "f1": 0.8179924242424244
+      }
+    },
+    "heavy_noise": {
+      "amount_paise": {
+        "support": 1917,
+        "absent_by_design": 0,
+        "correct": 1779,
+        "false_positive": 0,
+        "missed": 138,
+        "precision": 1.0,
+        "recall": 0.9280125195618153,
+        "f1": 0.9626623376623377
+      },
+      "txn_date": {
+        "support": 1917,
+        "absent_by_design": 0,
+        "correct": 1779,
+        "false_positive": 0,
+        "missed": 138,
+        "precision": 1.0,
+        "recall": 0.9280125195618153,
+        "f1": 0.9626623376623377
+      },
+      "direction": {
+        "support": 1917,
+        "absent_by_design": 0,
+        "correct": 1741,
+        "false_positive": 38,
+        "missed": 176,
+        "precision": 0.9786396852164138,
+        "recall": 0.908189880020866,
+        "f1": 0.9420995670995671
+      },
+      "merchant_norm": {
+        "support": 1917,
+        "absent_by_design": 0,
+        "correct": 1301,
+        "false_positive": 393,
+        "missed": 616,
+        "precision": 0.768004722550177,
+        "recall": 0.6786645800730308,
+        "f1": 0.7205760177236222
+      },
+      "reference_id": {
+        "support": 1756,
+        "absent_by_design": 161,
+        "correct": 82,
+        "false_positive": 257,
+        "missed": 1674,
+        "precision": 0.24188790560471976,
+        "recall": 0.04669703872437358,
+        "f1": 0.07828162291169452
+      }
+    },
+    "by_noise_level": {
+      "clean": {
+        "amount_paise": {
+          "support": 6172,
+          "absent_by_design": 0,
+          "correct": 6172,
+          "false_positive": 0,
+          "missed": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "txn_date": {
+          "support": 6172,
+          "absent_by_design": 0,
+          "correct": 6172,
+          "false_positive": 0,
+          "missed": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "direction": {
+          "support": 6172,
+          "absent_by_design": 0,
+          "correct": 6049,
+          "false_positive": 123,
+          "missed": 123,
+          "precision": 0.9800712896953986,
+          "recall": 0.9800712896953986,
+          "f1": 0.9800712896953986
+        },
+        "merchant_norm": {
+          "support": 6172,
+          "absent_by_design": 0,
+          "correct": 4650,
+          "false_positive": 1208,
+          "missed": 1522,
+          "precision": 0.793786275179242,
+          "recall": 0.7534024627349319,
+          "f1": 0.7730673316708229
+        },
+        "reference_id": {
+          "support": 5608,
+          "absent_by_design": 564,
+          "correct": 5044,
+          "false_positive": 554,
+          "missed": 564,
+          "precision": 0.901036084315827,
+          "recall": 0.8994293865905849,
+          "f1": 0.9002320185614849
+        }
+      },
+      "moderate": {
+        "amount_paise": {
+          "support": 4323,
+          "absent_by_design": 0,
+          "correct": 4252,
+          "false_positive": 0,
+          "missed": 71,
+          "precision": 1.0,
+          "recall": 0.9835762202174416,
+          "f1": 0.9917201166180758
+        },
+        "txn_date": {
+          "support": 4323,
+          "absent_by_design": 0,
+          "correct": 4252,
+          "false_positive": 0,
+          "missed": 71,
+          "precision": 1.0,
+          "recall": 0.9835762202174416,
+          "f1": 0.9917201166180758
+        },
+        "direction": {
+          "support": 4323,
+          "absent_by_design": 0,
+          "correct": 4163,
+          "false_positive": 89,
+          "missed": 160,
+          "precision": 0.979068673565381,
+          "recall": 0.9629886652787416,
+          "f1": 0.9709620991253644
+        },
+        "merchant_norm": {
+          "support": 4323,
+          "absent_by_design": 0,
+          "correct": 2665,
+          "false_positive": 1462,
+          "missed": 1658,
+          "precision": 0.6457475163557064,
+          "recall": 0.61647004395096,
+          "f1": 0.6307692307692307
+        },
+        "reference_id": {
+          "support": 3946,
+          "absent_by_design": 377,
+          "correct": 3512,
+          "false_positive": 361,
+          "missed": 434,
+          "precision": 0.9067906016008263,
+          "recall": 0.8900152052711606,
+          "f1": 0.8983245939378436
+        }
+      },
+      "heavy": {
+        "amount_paise": {
+          "support": 1917,
+          "absent_by_design": 0,
+          "correct": 1779,
+          "false_positive": 0,
+          "missed": 138,
+          "precision": 1.0,
+          "recall": 0.9280125195618153,
+          "f1": 0.9626623376623377
+        },
+        "txn_date": {
+          "support": 1917,
+          "absent_by_design": 0,
+          "correct": 1779,
+          "false_positive": 0,
+          "missed": 138,
+          "precision": 1.0,
+          "recall": 0.9280125195618153,
+          "f1": 0.9626623376623377
+        },
+        "direction": {
+          "support": 1917,
+          "absent_by_design": 0,
+          "correct": 1741,
+          "false_positive": 38,
+          "missed": 176,
+          "precision": 0.9786396852164138,
+          "recall": 0.908189880020866,
+          "f1": 0.9420995670995671
+        },
+        "merchant_norm": {
+          "support": 1917,
+          "absent_by_design": 0,
+          "correct": 1301,
+          "false_positive": 393,
+          "missed": 616,
+          "precision": 0.768004722550177,
+          "recall": 0.6786645800730308,
+          "f1": 0.7205760177236222
+        },
+        "reference_id": {
+          "support": 1756,
+          "absent_by_design": 161,
+          "correct": 82,
+          "false_positive": 257,
+          "missed": 1674,
+          "precision": 0.24188790560471976,
+          "recall": 0.04669703872437358,
+          "f1": 0.07828162291169452
+        }
+      }
+    },
+    "synthetic_error_examples": {
+      "all": [
+        {
+          "email_id": "U039-E00031",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U026-E00046",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U031-E00061",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U031-E00071",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U032-E00087",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U034-E00067",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U006-E00096",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U001-E00084",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U042-E00093",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U007-E00121",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U047-E00143",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U038-E00189",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U009-E00141",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U008-E00170",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U035-E00128",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U022-E00192",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U048-E00187",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U037-E00224",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U017-E00184",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U019-E00213",
+          "field": "amount_paise",
+          "kind": "missed"
+        }
+      ],
+      "clean": [
+        {
+          "email_id": "U050-E00035",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U025-E00026",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U029-E00009",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U013-E00037",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U002-E00021",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U024-E00020",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U036-E00100",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U012-E00123",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U025-E00114",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U044-E00098",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U028-E00092",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U046-E00123",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U032-E00192",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U025-E00184",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U040-E00189",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U046-E00172",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U017-E00225",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U012-E00264",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U044-E00226",
+          "field": "direction",
+          "kind": "wrong value"
+        },
+        {
+          "email_id": "U025-E00251",
+          "field": "direction",
+          "kind": "wrong value"
+        }
+      ],
+      "moderate": [
+        {
+          "email_id": "U031-E00061",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U031-E00071",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U032-E00087",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U001-E00084",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U047-E00143",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U038-E00189",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U008-E00170",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U035-E00128",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U022-E00192",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U048-E00187",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U037-E00224",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U046-E00152",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U050-E00248",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U043-E00243",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U016-E00261",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U014-E00251",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U035-E00219",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U015-E00259",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U032-E00341",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U039-E00308",
+          "field": "amount_paise",
+          "kind": "missed"
+        }
+      ],
+      "heavy": [
+        {
+          "email_id": "U039-E00031",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U026-E00046",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U034-E00067",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U006-E00096",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U042-E00093",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U007-E00121",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U009-E00141",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U017-E00184",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U019-E00213",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U038-E00246",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U044-E00213",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U044-E00212",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U049-E00229",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U004-E00220",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U015-E00220",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U014-E00224",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U036-E00279",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U002-E00261",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U010-E00285",
+          "field": "amount_paise",
+          "kind": "missed"
+        },
+        {
+          "email_id": "U026-E00317",
+          "field": "amount_paise",
+          "kind": "missed"
+        }
+      ]
+    }
+  },
+  "note": "Single held-out evaluation after split and validation-selected model config were frozen; standard and heavy-noise results were computed in the same pass.",
+  "timestamp_utc": "2026-11-25T15:53:09.809182+00:00"
+}

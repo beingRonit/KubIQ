@@ -1,0 +1,1 @@
+"""KubIQ text models."""

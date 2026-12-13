@@ -1,0 +1,66 @@
+{
+  "bundle_name": "cirrus_ledger_v1",
+  "bundle_version": "1.0.0",
+  "schema_version": "1.0",
+  "ownership": "FINANCIAL_ANALYTICS",
+  "contributor_role": "FINANCIAL_ANALYTICS",
+  "authoring": "Financial-analytics-directed synthetic data design; no human manual authorship is claimed",
+  "generation_method": "Deterministic Python script",
+  "generator_script_version": "1.0.0",
+  "generated_at_utc": "2026-12-01T17:23:42Z",
+  "seed": 42,
+  "email_count": 72,
+  "gt_email_count": 72,
+  "gt_transaction_count": 48,
+  "class_counts": {
+    "transaction": 48,
+    "non_transaction": 24
+  },
+  "sender_family": {
+    "sender_family_id": "cirrus_ledger_family",
+    "sender_domain": "notices.cirrusledger.example",
+    "description": "Cirrus Ledger fictional account-notice and payment-receipt sender family"
+  },
+  "contract_version": "KubIQ shared contract (pipeline/shared/contracts.py); stress CSV protocol schema 1.0",
+  "synthetic_only": true,
+  "used_for_training_validation_tuning_or_model_selection": false,
+  "frozen": true,
+  "freeze_date": "2026-12-01",
+  "families": [
+    {
+      "sender_family_id": "cirrus_ledger_family",
+      "sender_domain": "notices.cirrusledger.example",
+      "contributor": "ANALYTICS",
+      "created_at": "2026-12-01",
+      "construction_method": "Financial-analytics-directed deterministic script; seed recorded in this manifest",
+      "negative_labels_reviewed": true,
+      "negative_label_review_method": "Deterministic content-rule validation; no independent human review is claimed."
+    }
+  ],
+  "scenarios": [
+    "debit card purchase",
+    "completed payment",
+    "utility bill payment",
+    "subscription charge",
+    "refund credited",
+    "other income credit",
+    "localized currency and lakh formatting",
+    "multiple date renderings",
+    "optional references",
+    "bill reminder",
+    "failed payment",
+    "pending payment",
+    "promotion",
+    "statement",
+    "security notice"
+  ],
+  "dedup_scenarios": {
+    "included": false,
+    "reason": "Protocol transaction GT has no dedup-group field; one transaction email per unique transaction is used."
+  },
+  "file_sha256": {
+    "gt_emails.csv": "fa6d02db1b81e378ce35de080e4b8f239e84c21f5ba21eed3fc87d4793ebeaf4",
+    "gt_transactions.csv": "e8841801cd1153e5c725422e5e4f61d29638b3f5253a877baac0f72356fce7bd",
+    "emails.jsonl": "f280b2e2615c273877751ea187a62adcafad840b45c57fede9923bb0c644d588"
+  }
+}

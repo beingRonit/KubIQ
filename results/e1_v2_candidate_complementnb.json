@@ -1,0 +1,810 @@
+{
+  "experiment": "E1_v2",
+  "source": "synthetic_validation",
+  "dataset": "data/stage5_v010_50_final",
+  "dataset_version": "0.10.0",
+  "split_path": "data/splits/e1_split_v2.csv",
+  "split_sha256": "0d78b59e2dde94f94181fbc2dfe6aaf707fd044f4adb26362c525805d7ea7b87",
+  "seed": 42,
+  "families": {
+    "train": 28,
+    "validation": 6,
+    "test": 6
+  },
+  "n_train": 63175,
+  "n_validation": 13596,
+  "support_train": [
+    5341,
+    57834
+  ],
+  "support_validation": [
+    1200,
+    12396
+  ],
+  "validation_models": {
+    "ComplementNB_old_features": {
+      "precision": [
+        0.43682664054848186,
+        0.9733425653453349
+      ],
+      "recall": [
+        0.7433333333333333,
+        0.9072281381090674
+      ],
+      "f1": [
+        0.5502776064157927,
+        0.9391231732776618
+      ],
+      "macro_f1": 0.7447003898467273,
+      "confusion_matrix": [
+        [
+          892,
+          308
+        ],
+        [
+          1150,
+          11246
+        ]
+      ],
+      "support": [
+        1200,
+        12396
+      ],
+      "threshold": 0.5400000000000001,
+      "threshold_max_negative_recall_positive_ge_095": 0.07,
+      "feature_set": "word TF-IDF only (historical baseline)",
+      "vectorizer_fit": "train only"
+    },
+    "ComplementNB": {
+      "precision": [
+        0.4651639344262295,
+        0.9941735389028326
+      ],
+      "recall": [
+        0.9458333333333333,
+        0.8947241045498547
+      ],
+      "f1": [
+        0.6236263736263736,
+        0.9418308423913043
+      ],
+      "macro_f1": 0.7827286080088389,
+      "confusion_matrix": [
+        [
+          1135,
+          65
+        ],
+        [
+          1305,
+          11091
+        ]
+      ],
+      "support": [
+        1200,
+        12396
+      ],
+      "threshold": 0.9400000000000002,
+      "threshold_max_negative_recall_positive_ge_095": null,
+      "alternative_metrics": null,
+      "feature_set": "word 1-2 + char_wb 3-5 + seven structural flags",
+      "vectorizer_fit": "train only"
+    },
+    "LogisticRegression": {
+      "precision": [
+        0.9827288428324698,
+        0.9515249289390797
+      ],
+      "recall": [
+        0.4741666666666667,
+        0.9991932881574701
+      ],
+      "f1": [
+        0.6396852164137156,
+        0.9747766890961319
+      ],
+      "macro_f1": 0.8072309527549237,
+      "confusion_matrix": [
+        [
+          569,
+          631
+        ],
+        [
+          10,
+          12386
+        ]
+      ],
+      "support": [
+        1200,
+        12396
+      ],
+      "threshold": 0.09000000000000001,
+      "threshold_max_negative_recall_positive_ge_095": 0.16000000000000003,
+      "alternative_metrics": {
+        "precision": [
+          0.49375520399666945,
+          0.9510286405808794
+        ],
+        "recall": [
+          0.49416666666666664,
+          0.9509519199741853
+        ],
+        "f1": [
+          0.49396084964598086,
+          0.9509902787301844
+        ],
+        "macro_f1": 0.7224755641880827,
+        "confusion_matrix": [
+          [
+            593,
+            607
+          ],
+          [
+            608,
+            11788
+          ]
+        ],
+        "support": [
+          1200,
+          12396
+        ]
+      },
+      "feature_set": "word 1-2 + char_wb 3-5 + seven structural flags",
+      "vectorizer_fit": "train only"
+    },
+    "LinearSVC": {
+      "precision": [
+        0.9933665008291874,
+        0.9537443238666975
+      ],
+      "recall": [
+        0.49916666666666665,
+        0.9996773152629881
+      ],
+      "f1": [
+        0.6644481419855796,
+        0.9761707826223955
+      ],
+      "macro_f1": 0.8203094623039875,
+      "confusion_matrix": [
+        [
+          599,
+          601
+        ],
+        [
+          4,
+          12392
+        ]
+      ],
+      "support": [
+        1200,
+        12396
+      ],
+      "threshold": 0.4000000000000001,
+      "threshold_max_negative_recall_positive_ge_095": 0.6800000000000002,
+      "alternative_metrics": {
+        "precision": [
+          0.5145299145299145,
+          0.9518751005955255
+        ],
+        "recall": [
+          0.5016666666666667,
+          0.9541787673443046
+        ],
+        "f1": [
+          0.5080168776371308,
+          0.9530255418580291
+        ],
+        "macro_f1": 0.73052120974758,
+        "confusion_matrix": [
+          [
+            602,
+            598
+          ],
+          [
+            568,
+            11828
+          ]
+        ],
+        "support": [
+          1200,
+          12396
+        ]
+      },
+      "feature_set": "word 1-2 + char_wb 3-5 + seven structural flags",
+      "vectorizer_fit": "train only"
+    }
+  },
+  "chosen_model": "LinearSVC",
+  "chosen_threshold": 0.4000000000000001,
+  "threshold_rule": "validation maximum macro-F1; ties choose higher threshold",
+  "alternative_threshold_rule": "maximum negative recall subject to positive recall >= 0.95",
+  "chosen_validation_metrics": {
+    "precision": [
+      0.9933665008291874,
+      0.9537443238666975
+    ],
+    "recall": [
+      0.49916666666666665,
+      0.9996773152629881
+    ],
+    "f1": [
+      0.6644481419855796,
+      0.9761707826223955
+    ],
+    "macro_f1": 0.8203094623039875,
+    "confusion_matrix": [
+      [
+        599,
+        601
+      ],
+      [
+        4,
+        12392
+      ]
+    ],
+    "support": [
+      1200,
+      12396
+    ]
+  },
+  "validation_false_positive_templates": [
+    {
+      "template_id": "foodie_promo_t1",
+      "false_positives": 598,
+      "examples": [
+        {
+          "email_id": "U020-E01518",
+          "subject": "50% off your next order",
+          "body_text": "Get 50% off up to Rs 222.00 on orders above Rs 299. Use code SAVE50. Valid till 1 Jan 2025.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe"
+        },
+        {
+          "email_id": "U040-E01770",
+          "subject": "50% off your next order",
+          "body_text": "Get 50% off up to INR 275.00 on orders above Rs 299. Use code SAVE50. Valid till 02/01/2025.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To u"
+        },
+        {
+          "email_id": "U035-E01359",
+          "subject": "50% off your next order",
+          "body_text": "Get 50% off up to ₹276 on orders above Rs 299. Use code SAVE50. Valid till 02-01-2025.\n\nThis is an automated message. Please do not reply. Terms and "
+        }
+      ]
+    },
+    {
+      "template_id": "foodie_promo_t2",
+      "false_positives": 3,
+      "examples": [
+        {
+          "email_id": "U035-E01386",
+          "subject": "WEEKEND FEAST OFFERS",
+          "body_text": "Combos starting at INR 210.00! Order now on Fodoie and save big.\n\nDate: 03/05/2025\n\nTransaciton details follow.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe, click the link in your account settings"
+        },
+        {
+          "email_id": "U014-E01612",
+          "subject": "WEEKEND FEAST OFFERS",
+          "body_text": "Combos  starting  at  ₹276!  Order  now  on  Foodie  and  save  big.\n\nDate:  28-11-2025\n\nTransaction  detials  follow.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe, click the link in your account settings"
+        },
+        {
+          "email_id": "U005-E01679",
+          "subject": "Weekend feast offers",
+          "body_text": "Combos  starting  at  Rs.140.00!  Order  now  on  Foodie  and  save  big.\nDate:  25-02-2026\nTrasnaction  details  follow.\n\nThis is an automated message. Please do not reply. Terms and conditions apply. (c) Fictional Brand Pvt Ltd. To unsubscribe, click"
+        }
+      ]
+    }
+  ],
+  "tfidf_leakage_audit": {
+    "top25_positive": [
+      {
+        "feature": "has_ref_pattern",
+        "weight": 0.631367012703995
+      },
+      {
+        "feature": "has_amount_pattern",
+        "weight": 0.30004947026536016
+      },
+      {
+        "feature": "order",
+        "weight": 0.2985447417040021
+      },
+      {
+        "feature": "on",
+        "weight": 0.21632402210878146
+      },
+      {
+        "feature": "transfer",
+        "weight": 0.21426378641277152
+      },
+      {
+        "feature": "complete html",
+        "weight": 0.2079183626350646
+      },
+      {
+        "feature": "credited",
+        "weight": 0.19488159534003832
+      },
+      {
+        "feature": "333 bill",
+        "weight": 0.1940525669569421
+      },
+      {
+        "feature": "completed html",
+        "weight": 0.18841185542354175
+      },
+      {
+        "feature": "invoice html",
+        "weight": 0.18681315670299417
+      },
+      {
+        "feature": "bill",
+        "weight": 0.18161169884928693
+      },
+      {
+        "feature": "renewed",
+        "weight": 0.16827210503028386
+      },
+      {
+        "feature": "invoice",
+        "weight": 0.1645231572419011
+      },
+      {
+        "feature": "333 order",
+        "weight": 0.16305333554061752
+      },
+      {
+        "feature": "has_debit_credit_verb",
+        "weight": 0.15605112371884197
+      },
+      {
+        "feature": "subscription",
+        "weight": 0.15405675025006235
+      },
+      {
+        "feature": "you for",
+        "weight": 0.15259826796222928
+      },
+      {
+        "feature": "processed",
+        "weight": 0.15196159236782844
+      },
+      {
+        "feature": "bank",
+        "weight": 0.1506434788885117
+      },
+      {
+        "feature": "transfer completed",
+        "weight": 0.14689235190063782
+      },
+      {
+        "feature": "re span",
+        "weight": 0.14607678236430113
+      },
+      {
+        "feature": "your freshkart",
+        "weight": 0.14548855146563222
+      },
+      {
+        "feature": "order invoice",
+        "weight": 0.14548855146563222
+      },
+      {
+        "feature": "freshkart order",
+        "weight": 0.14548855146563222
+      },
+      {
+        "feature": "receipt",
+        "weight": 0.14521970553642288
+      }
+    ],
+    "top25_negative": [
+      {
+        "feature": "has_due_or_offer_words",
+        "weight": -0.8541854098838173
+      },
+      {
+        "feature": "be",
+        "weight": -0.8390954089728634
+      },
+      {
+        "feature": "not be",
+        "weight": -0.7344835480839512
+      },
+      {
+        "feature": "will",
+        "weight": -0.6140661747887036
+      },
+      {
+        "feature": "failed html",
+        "weight": -0.5768233125380635
+      },
+      {
+        "feature": "date",
+        "weight": -0.5409323003761991
+      },
+      {
+        "feature": "has_otp_words",
+        "weight": -0.5307967054461619
+      },
+      {
+        "feature": "333 date",
+        "weight": -0.5154240567972715
+      },
+      {
+        "feature": "declined",
+        "weight": -0.5057665546795443
+      },
+      {
+        "feature": "transaction",
+        "weight": -0.505363762540605
+      },
+      {
+        "feature": "failed",
+        "weight": -0.49478509843418755
+      },
+      {
+        "feature": "transaction failed",
+        "weight": -0.49478509843418755
+      },
+      {
+        "feature": "your upi",
+        "weight": -0.49478509843418755
+      },
+      {
+        "feature": " be ",
+        "weight": -0.39134110067301925
+      },
+      {
+        "feature": "be ",
+        "weight": -0.381287763080068
+      },
+      {
+        "feature": "ed.",
+        "weight": -0.3781353028185388
+      },
+      {
+        "feature": "ed. ",
+        "weight": -0.3781353028185388
+      },
+      {
+        "feature": "be completed",
+        "weight": -0.3655889951728099
+      },
+      {
+        "feature": "completed no",
+        "weight": -0.3655889951728099
+      },
+      {
+        "feature": "initiated",
+        "weight": -0.3490304834421511
+      },
+      {
+        "feature": "payment declined",
+        "weight": -0.3478158981555046
+      },
+      {
+        "feature": "will not",
+        "weight": -0.3478158981555046
+      },
+      {
+        "feature": "no amount",
+        "weight": -0.34426954123418235
+      },
+      {
+        "feature": "could",
+        "weight": -0.3306550199504616
+      },
+      {
+        "feature": "could not",
+        "weight": -0.3306550199504616
+      }
+    ],
+    "review": [
+      {
+        "polarity": "negative",
+        "feature": "has_due_or_offer_words",
+        "weight": -0.8541854098838173,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "be",
+        "weight": -0.8390954089728634,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "not be",
+        "weight": -0.7344835480839512,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "will",
+        "weight": -0.6140661747887036,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "failed html",
+        "weight": -0.5768233125380635,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "date",
+        "weight": -0.5409323003761991,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "has_otp_words",
+        "weight": -0.5307967054461619,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "333 date",
+        "weight": -0.5154240567972715,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "declined",
+        "weight": -0.5057665546795443,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "transaction",
+        "weight": -0.505363762540605,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "failed",
+        "weight": -0.49478509843418755,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "transaction failed",
+        "weight": -0.49478509843418755,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "your upi",
+        "weight": -0.49478509843418755,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": " be ",
+        "weight": -0.39134110067301925,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "be ",
+        "weight": -0.381287763080068,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "ed.",
+        "weight": -0.3781353028185388,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "ed. ",
+        "weight": -0.3781353028185388,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "be completed",
+        "weight": -0.3655889951728099,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "completed no",
+        "weight": -0.3655889951728099,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "initiated",
+        "weight": -0.3490304834421511,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "payment declined",
+        "weight": -0.3478158981555046,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "will not",
+        "weight": -0.3478158981555046,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "no amount",
+        "weight": -0.34426954123418235,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "could",
+        "weight": -0.3306550199504616,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "negative",
+        "feature": "could not",
+        "weight": -0.3306550199504616,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "has_ref_pattern",
+        "weight": 0.631367012703995,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "has_amount_pattern",
+        "weight": 0.30004947026536016,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "order",
+        "weight": 0.2985447417040021,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "on",
+        "weight": 0.21632402210878146,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "transfer",
+        "weight": 0.21426378641277152,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "complete html",
+        "weight": 0.2079183626350646,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "credited",
+        "weight": 0.19488159534003832,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "333 bill",
+        "weight": 0.1940525669569421,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "completed html",
+        "weight": 0.18841185542354175,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "invoice html",
+        "weight": 0.18681315670299417,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "bill",
+        "weight": 0.18161169884928693,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "renewed",
+        "weight": 0.16827210503028386,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "invoice",
+        "weight": 0.1645231572419011,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "333 order",
+        "weight": 0.16305333554061752,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "has_debit_credit_verb",
+        "weight": 0.15605112371884197,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "subscription",
+        "weight": 0.15405675025006235,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "you for",
+        "weight": 0.15259826796222928,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "processed",
+        "weight": 0.15196159236782844,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "bank",
+        "weight": 0.1506434788885117,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "transfer completed",
+        "weight": 0.14689235190063782,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "re span",
+        "weight": 0.14607678236430113,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "your freshkart",
+        "weight": 0.14548855146563222,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "order invoice",
+        "weight": 0.14548855146563222,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "freshkart order",
+        "weight": 0.14548855146563222,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      },
+      {
+        "polarity": "positive",
+        "feature": "receipt",
+        "weight": 0.14521970553642288,
+        "verdict": "ordinary lexical/structural feature; manual review required"
+      }
+    ],
+    "synthetic_metadata_matches": 0,
+    "fictional_domain_matches": 0
+  },
+  "test_families_loaded": false,
+  "config_frozen": false,
+  "timestamp_utc": "2026-11-25T20:48:24.345683+05:30",
+  "final_model_path": "models/e1_v2_candidate_complementnb.pkl",
+  "final_model_sha256": "4e6cf5d6df3b3c81b95debd1a2dcf6206a3d13dca47c1c2941a692cbfdf613e8",
+  "status": "superseded validation-only candidate; no test families accessed"
+}

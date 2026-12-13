@@ -1,0 +1,55 @@
+profile_id,email_id,direction,amount_paise,currency,txn_date,merchant_raw,merchant_norm,reference_id,extraction_confidence,category,txn_type,category_confidence,source_kind
+P01,P01_ELECTRICITY_01,DEBIT,100000,INR,2026-01-05,Tata Power,tata_power,,1.0,Utilities,BILL,1.0,bank
+P01,P01_ELECTRICITY_02,DEBIT,100000,INR,2026-02-05,Tata Power,tata_power,,1.0,Utilities,BILL,1.0,bank
+P01,P01_ELECTRICITY_03,DEBIT,100000,INR,2026-03-05,Tata Power,tata_power,,1.0,Utilities,BILL,1.0,bank
+P01,P01_ELECTRICITY_04,DEBIT,170000,INR,2026-04-05,Tata Power,tata_power,,1.0,Utilities,BILL,1.0,bank
+P02,P02_FOOD_01,DEBIT,18000,INR,2026-01-05,Swiggy,swiggy,,1.0,Food,PURCHASE,1.0,bank
+P02,P02_FOOD_02,DEBIT,21000,INR,2026-01-09,Swiggy,swiggy,,1.0,Food,PURCHASE,1.0,bank
+P02,P02_FOOD_03,DEBIT,19500,INR,2026-01-13,Swiggy,swiggy,,1.0,Food,PURCHASE,1.0,bank
+P02,P02_FOOD_04,DEBIT,22000,INR,2026-01-17,Swiggy,swiggy,,1.0,Food,PURCHASE,1.0,bank
+P02,P02_FOOD_05,DEBIT,18500,INR,2026-01-21,Swiggy,swiggy,,1.0,Food,PURCHASE,1.0,bank
+P02,P02_FOOD_06,DEBIT,20500,INR,2026-01-25,Swiggy,swiggy,,1.0,Food,PURCHASE,1.0,bank
+P02,P02_FOOD_SPIKE,DEBIT,140000,INR,2026-02-10,Swiggy,swiggy,,1.0,Food,PURCHASE,1.0,bank
+P03,P03_NORMAL_01,DEBIT,20000,INR,2026-01-05,Local Market,local_market,,1.0,Groceries,PURCHASE,1.0,bank
+P03,P03_NORMAL_02,DEBIT,24000,INR,2026-01-09,Local Market,local_market,,1.0,Groceries,PURCHASE,1.0,bank
+P03,P03_NORMAL_03,DEBIT,22000,INR,2026-01-13,Local Market,local_market,,1.0,Groceries,PURCHASE,1.0,bank
+P03,P03_NORMAL_04,DEBIT,19000,INR,2026-01-17,Local Market,local_market,,1.0,Groceries,PURCHASE,1.0,bank
+P03,P03_NORMAL_05,DEBIT,25000,INR,2026-01-21,Local Market,local_market,,1.0,Groceries,PURCHASE,1.0,bank
+P03,P03_NORMAL_06,DEBIT,21000,INR,2026-01-25,Local Market,local_market,,1.0,Groceries,PURCHASE,1.0,bank
+P03,P03_NEW_MERCHANT,DEBIT,250000,INR,2026-04-15,Luxury Store,luxury_store,,1.0,Shopping,PURCHASE,1.0,bank
+P04,P04_STREAM_01,DEBIT,49900,INR,2026-01-05,Cloud Stream,cloud_stream,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P04,P04_STREAM_02,DEBIT,49900,INR,2026-02-05,Cloud Stream,cloud_stream,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P04,P04_STREAM_03,DEBIT,49900,INR,2026-03-05,Cloud Stream,cloud_stream,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P04,P04_STREAM_EXTRA,DEBIT,49900,INR,2026-03-12,Cloud Stream,cloud_stream,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P05,P05_MUSIC_01,DEBIT,29900,INR,2026-01-05,Music Plus,music_plus,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P05,P05_MUSIC_02,DEBIT,29900,INR,2026-02-05,Music Plus,music_plus,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P05,P05_MUSIC_03,DEBIT,29900,INR,2026-03-05,Music Plus,music_plus,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P05,P05_LATER_ACTIVITY,DEBIT,10000,INR,2026-06-25,Local Store,local_store,,1.0,Groceries,PURCHASE,1.0,bank
+P06,P06_VIDEO_01,DEBIT,19900,INR,2026-01-05,Video Club,video_club,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P06,P06_VIDEO_02,DEBIT,19900,INR,2026-02-05,Video Club,video_club,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P06,P06_VIDEO_03,DEBIT,19900,INR,2026-03-05,Video Club,video_club,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P06,P06_VIDEO_04,DEBIT,19900,INR,2026-04-05,Video Club,video_club,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P06,P06_VIDEO_05,DEBIT,19900,INR,2026-05-05,Video Club,video_club,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P06,P06_VIDEO_06,DEBIT,19900,INR,2026-06-05,Video Club,video_club,,1.0,Entertainment,SUBSCRIPTION,1.0,bank
+P07,P07_FOOD_PREV_1,DEBIT,100000,INR,2026-04-05,Restaurant One,restaurant_one,,1.0,Food,PURCHASE,1.0,bank
+P07,P07_FOOD_PREV_2,DEBIT,100000,INR,2026-04-15,Restaurant Two,restaurant_two,,1.0,Food,PURCHASE,1.0,bank
+P07,P07_FOOD_CUR_1,DEBIT,150000,INR,2026-05-05,Restaurant One,restaurant_one,,1.0,Food,PURCHASE,1.0,bank
+P07,P07_FOOD_CUR_2,DEBIT,200000,INR,2026-05-15,Restaurant Two,restaurant_two,,1.0,Food,PURCHASE,1.0,bank
+P08,P08_SALARY_01,DEBIT,4000000,INR,2026-01-01,Employer Salary,employer_salary,,1.0,Income,SALARY,1.0,bank
+P08,P08_GROCERY_01,DEBIT,105000,INR,2026-01-10,Local Grocery,local_grocery,,1.0,Groceries,PURCHASE,1.0,bank
+P08,P08_FOOD_01,DEBIT,32000,INR,2026-01-18,Local Cafe,local_cafe,,1.0,Food,PURCHASE,1.0,bank
+P08,P08_SALARY_02,DEBIT,4000000,INR,2026-02-01,Employer Salary,employer_salary,,1.0,Income,SALARY,1.0,bank
+P08,P08_GROCERY_02,DEBIT,110000,INR,2026-02-10,Local Grocery,local_grocery,,1.0,Groceries,PURCHASE,1.0,bank
+P08,P08_FOOD_02,DEBIT,30000,INR,2026-02-18,Local Cafe,local_cafe,,1.0,Food,PURCHASE,1.0,bank
+P08,P08_SALARY_03,DEBIT,4000000,INR,2026-03-01,Employer Salary,employer_salary,,1.0,Income,SALARY,1.0,bank
+P08,P08_GROCERY_03,DEBIT,100000,INR,2026-03-10,Local Grocery,local_grocery,,1.0,Groceries,PURCHASE,1.0,bank
+P08,P08_FOOD_03,DEBIT,32000,INR,2026-03-18,Local Cafe,local_cafe,,1.0,Food,PURCHASE,1.0,bank
+P08,P08_SALARY_04,DEBIT,4000000,INR,2026-04-01,Employer Salary,employer_salary,,1.0,Income,SALARY,1.0,bank
+P08,P08_GROCERY_04,DEBIT,105000,INR,2026-04-10,Local Grocery,local_grocery,,1.0,Groceries,PURCHASE,1.0,bank
+P08,P08_FOOD_04,DEBIT,30000,INR,2026-04-18,Local Cafe,local_cafe,,1.0,Food,PURCHASE,1.0,bank
+P08,P08_SALARY_05,DEBIT,4000000,INR,2026-05-01,Employer Salary,employer_salary,,1.0,Income,SALARY,1.0,bank
+P08,P08_GROCERY_05,DEBIT,110000,INR,2026-05-10,Local Grocery,local_grocery,,1.0,Groceries,PURCHASE,1.0,bank
+P08,P08_FOOD_05,DEBIT,32000,INR,2026-05-18,Local Cafe,local_cafe,,1.0,Food,PURCHASE,1.0,bank
+P08,P08_SALARY_06,DEBIT,4000000,INR,2026-06-01,Employer Salary,employer_salary,,1.0,Income,SALARY,1.0,bank
+P08,P08_GROCERY_06,DEBIT,100000,INR,2026-06-10,Local Grocery,local_grocery,,1.0,Groceries,PURCHASE,1.0,bank
+P08,P08_FOOD_06,DEBIT,30000,INR,2026-06-18,Local Cafe,local_cafe,,1.0,Food,PURCHASE,1.0,bank

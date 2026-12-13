@@ -1,0 +1,13 @@
+{
+  "dataset": "KubIQ Independent Analytics Benchmark",
+  "version": "1.0",
+  "synthetic": true,
+  "profiles": 8,
+  "transactions": 54,
+  "currency": "INR",
+  "amount_unit": "paise",
+  "files": [
+    "transactions.csv",
+    "expected_scenarios.json"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "generator_version": "0.10.0",
+  "seed": 42,
+  "users": 50,
+  "months": 24,
+  "start": "2025-01-01",
+  "dup_rate": 0.3,
+  "n_emails": 90383,
+  "n_transaction_emails": 82642,
+  "n_sender_families": 40,
+  "persona_counts": {
+    "student": 13,
+    "salaried": 13,
+    "freelancer": 12,
+    "family": 12
+  }
+}

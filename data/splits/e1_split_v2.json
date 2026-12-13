@@ -1,0 +1,38 @@
+{
+  "frozen": true,
+  "seed": 42,
+  "dataset": "data/stage5_v010_50_final",
+  "generator_version": "0.10.0",
+  "ratios_requested": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "algorithm": "seeded 64-start family-level simulated annealing; fixed 70/15/15 group counts; preserve both labels in every partition",
+  "family_counts": {
+    "train": 28,
+    "validation": 6,
+    "test": 6
+  },
+  "class_support": {
+    "train": {
+      "negative": 5341,
+      "positive": 57834
+    },
+    "validation": {
+      "negative": 1200,
+      "positive": 12396
+    },
+    "test": {
+      "negative": 1200,
+      "positive": 12412
+    }
+  },
+  "mixed_class_family_count": 5,
+  "objective": 0.00048005535148853626,
+  "assignment_sha256": "0d78b59e2dde94f94181fbc2dfe6aaf707fd044f4adb26362c525805d7ea7b87",
+  "source_label_rows": 90383,
+  "limitations": [
+    "Only five source families contain negative examples; each validation/test split can draw negative evidence from only one or a small number of independent families."
+  ]
+}

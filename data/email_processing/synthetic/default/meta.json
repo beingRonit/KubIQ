@@ -1,0 +1,11 @@
+{
+  "generator_version": "0.1.0",
+  "seed": 42,
+  "users": 2,
+  "months": 12,
+  "start": "2025-01-01",
+  "dup_rate": 0.3,
+  "n_emails": 1108,
+  "n_transaction_emails": 980,
+  "n_sender_families": 10
+}

@@ -1,0 +1,515 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-app: #f7f2e3;
+    --bg-sidebar: #f0ead9;
+    --bg-card: #fffcf5;
+    --bg-elevated: #ffffff;
+    --bg-input: #ffffff;
+    --bg-subtle: rgba(32, 39, 67, 0.05);
+    --text-primary: #202743;
+    --text-secondary: #656574;
+    --text-muted: #8c8a83;
+    --accent: #5b45c8;
+    --accent-hover: #4937ab;
+    --accent-contrast: #ffffff;
+    --accent-soft: rgba(91, 69, 200, 0.09);
+    --gold: #d4b46f;
+    --border: #e4dfd1;
+    --positive: #37836c;
+    --positive-soft: rgba(55, 131, 108, 0.1);
+    --negative: #d66770;
+    --negative-soft: rgba(214, 103, 112, 0.1);
+    --warning: #a58035;
+    --warning-soft: rgba(165, 128, 53, 0.12);
+    --overlay: rgba(18, 18, 18, 0.42);
+    --chart-income: #37836c;
+    --chart-expenses: #d66770;
+    --chart-savings: #5b45c8;
+    --chart-investments: #4c8dab;
+    --chart-goals: #d4b46f;
+    --chart-neutral: #858596;
+    --shadow-card: 0 1px 2px rgba(32, 39, 67, 0.04), 0 6px 20px rgba(32, 39, 67, 0.05);
+    --font-sans: "Manrope", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: var(--text-primary);
+    background: var(--bg-app);
+    font-family: var(--font-sans);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark,
+  [data-theme="dark"] {
+    --bg-app: #121212;
+    --bg-sidebar: #1a1a1a;
+    --bg-card: #1e1e1e;
+    --bg-elevated: #383838;
+    --bg-input: #2e2e2e;
+    --bg-subtle: rgba(224, 224, 224, 0.06);
+    --text-primary: #e0e0e0;
+    --text-secondary: #b0b0b0;
+    --text-muted: #858585;
+    --accent: #b7a6f6;
+    --accent-hover: #c7bafa;
+    --accent-contrast: #121212;
+    --accent-soft: rgba(183, 166, 246, 0.12);
+    --gold: #dcc58b;
+    --border: #383838;
+    --positive: #83c6a9;
+    --positive-soft: rgba(131, 198, 169, 0.12);
+    --negative: #e28a91;
+    --negative-soft: rgba(226, 138, 145, 0.12);
+    --warning: #dcc58b;
+    --warning-soft: rgba(220, 197, 139, 0.12);
+    --overlay: rgba(0, 0, 0, 0.55);
+    --chart-income: #83c6a9;
+    --chart-expenses: #e28a91;
+    --chart-savings: #b7a6f6;
+    --chart-investments: #82bbd5;
+    --chart-goals: #dcc58b;
+    --chart-neutral: #929292;
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 20px rgba(0, 0, 0, 0.25);
+    --shadow-resting: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-floating: 0 20px 48px rgba(0, 0, 0, 0.45), 0 3px 10px rgba(0, 0, 0, 0.3);
+    color: var(--text-primary);
+    background: var(--bg-app);
+  }
+
+  /* Arc registry token bridge: Arc components (date-range picker, bar chart,
+     donut chart) read their own variable names. Map them onto KubIQ tokens so
+     both themes and brand colors flow through without forking the sources.
+     Variables already shared by name (--accent, --border, --text-secondary,
+     --text-muted) are intentionally not redefined here. */
+  :root {
+    --foreground: var(--text-primary);
+    --surface: var(--bg-card);
+    --surface-raised: var(--bg-elevated);
+    --surface-muted: var(--bg-subtle);
+    --accent-strong: var(--accent-hover);
+    --accent-subtle: var(--accent-soft);
+    --accent-foreground: var(--accent-contrast);
+    --border-subtle: color-mix(in srgb, var(--border) 55%, var(--bg-app));
+    --border-strong: color-mix(in srgb, var(--border) 45%, var(--text-muted));
+    --series-1: var(--chart-income);
+    --series-2: var(--chart-savings);
+    --series-3: var(--chart-goals);
+    --series-4: var(--chart-investments);
+    --font-display: var(--font-sans);
+    --font-body: var(--font-sans);
+    --text-xs: 0.75rem;
+    --text-sm: 0.8125rem;
+    --text-base: 0.9375rem;
+    --text-2xl: 1.375rem;
+    --text-3xl: 1.75rem;
+    --tracking-display: -0.03em;
+    --tracking-body: -0.01em;
+    --leading-display: 1.1;
+    --leading-body: 1.4;
+    --space-5: 1.125rem;
+    --space-6: 1.25rem;
+    --space-8: 1.5rem;
+    --radius-control: 0.875rem;
+    --radius-pill: 9999px;
+    --control-height-sm: 2rem;
+    --control-height-md: 2.5rem;
+    --duration-instant: 100ms;
+    --duration-fast: 150ms;
+    --duration-standard: 200ms;
+    --duration-considered: 360ms;
+    --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+    --shadow-resting: 0 1px 2px rgba(32, 39, 67, 0.05);
+    --shadow-floating: 0 20px 48px rgba(32, 39, 67, 0.12), 0 3px 10px rgba(32, 39, 67, 0.06);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: var(--bg-app);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+  }
+
+  button {
+    font: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border bg-surface shadow-card;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors duration-150 disabled:pointer-events-none disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply bg-brand text-brand-contrast hover:bg-brand-hover;
+  }
+
+  .btn-secondary {
+    @apply border bg-surface text-ink hover:bg-subtle;
+  }
+
+  .btn-danger {
+    @apply border border-negative bg-surface text-negative hover:bg-negative-soft;
+  }
+
+  .field {
+    @apply w-full rounded-lg border bg-input px-3 py-2 text-sm text-ink placeholder:text-faint;
+  }
+
+  .select {
+    @apply rounded-lg border border-line bg-input px-3 text-sm text-ink;
+    appearance: none;
+    -webkit-appearance: none;
+    height: var(--control-height-md);
+    padding-right: 2rem;
+    cursor: pointer;
+    font-weight: 500;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23656574' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.65rem center;
+    background-size: 1rem 1rem;
+    transition: border-color var(--duration-fast) var(--ease-standard),
+      background-color var(--duration-fast) var(--ease-standard),
+      box-shadow var(--duration-fast) var(--ease-standard);
+  }
+
+  [data-theme="dark"] .select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23b0b0b0' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+  }
+
+  .select:hover:not(:disabled) {
+    border-color: var(--border-strong);
+  }
+
+  .select:focus-visible {
+    border-color: var(--accent);
+  }
+
+  .select:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    background-color: var(--bg-subtle);
+  }
+
+  .select[aria-invalid="true"] {
+    border-color: var(--negative);
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-medium;
+  }
+
+  .chip-neutral {
+    @apply border-line bg-subtle text-muted;
+  }
+
+  .chip-positive {
+    @apply border-transparent bg-positive-soft text-positive;
+  }
+
+  .chip-negative {
+    @apply border-transparent bg-negative-soft text-negative;
+  }
+
+  .chip-warning {
+    @apply border-transparent bg-warning-soft text-warning;
+  }
+
+  .chip-accent {
+    @apply border-transparent bg-accent-soft text-brand;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-wider text-muted;
+  }
+
+  .eyebrow-demo {
+    @apply text-xs font-semibold uppercase tracking-wider text-warning;
+  }
+
+  .page-title {
+    @apply text-2xl font-bold tracking-tight text-ink sm:text-3xl;
+  }
+
+  .page-subtitle {
+    @apply mt-1.5 max-w-2xl text-sm leading-6 text-muted;
+  }
+
+  .empty-state {
+    @apply card p-6 text-sm text-muted;
+  }
+
+  .table-shell {
+    @apply card overflow-x-auto;
+  }
+
+  .data-table {
+    @apply w-full min-w-[720px] text-left text-sm;
+  }
+
+  .data-table thead {
+    @apply bg-subtle text-xs font-semibold uppercase tracking-wide text-muted;
+  }
+
+  .data-table th {
+    @apply p-3.5;
+  }
+
+  .data-table td {
+    @apply p-3.5;
+  }
+
+  .data-table tbody {
+    @apply divide-y divide-line;
+  }
+
+  .mono {
+    font-family: var(--font-mono);
+    font-size: 0.92em;
+  }
+
+  /* Odometer digit columns */
+  .odo {
+    position: relative;
+    display: inline-flex;
+    height: 1.3em;
+    align-items: center;
+    overflow: hidden;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    vertical-align: middle;
+    -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent);
+    mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent);
+  }
+
+  .odo-col {
+    position: relative;
+    display: block;
+    height: 1em;
+    width: 1ch;
+    flex: none;
+    overflow: hidden;
+  }
+
+  .odo-strip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    will-change: transform;
+    transition: transform 720ms cubic-bezier(0.22, 1.12, 0.36, 1);
+  }
+
+  .odo-strip > span {
+    display: block;
+    height: 1em;
+    line-height: 1;
+    text-align: center;
+  }
+
+  .odo-sep {
+    display: block;
+    flex: none;
+    line-height: 1;
+    text-align: center;
+  }
+
+  /* Backend Model Evaluation renders aggregate tables (API mode only). The
+     wrapper owns horizontal scrolling so wide metric tables never push the
+     page into a horizontal scrollbar. */
+  .model-evaluation {
+    min-width: 0;
+  }
+
+  .model-eval-section {
+    margin-top: 1.25rem;
+  }
+
+  .model-eval-section h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .model-eval-header .model-eval-scope,
+  .model-eval-summary,
+  .model-eval-empty {
+    margin: 0.5rem 0;
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+  }
+
+  .model-eval-table-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: calc(var(--radius-control) - 0.25rem);
+  }
+
+  .model-eval-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--text-sm);
+    text-align: left;
+  }
+
+  .model-eval-table th,
+  .model-eval-table td {
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  .model-eval-table th {
+    background: var(--bg-subtle);
+    color: var(--text-muted);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .model-eval-table td {
+    color: var(--text-primary);
+    overflow-wrap: anywhere;
+  }
+
+  .model-eval-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Insight Lens loading transition */
+.insight-arc {
+  animation: insight-arc-draw 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transform-origin: center;
+}
+.insight-arc-1 { animation-delay: 0.04s; }
+.insight-arc-2 { animation-delay: 0.08s; }
+
+@keyframes insight-arc-draw {
+  from { stroke-dashoffset: var(--arc-len, 600); opacity: 0; }
+  to { stroke-dashoffset: 0; opacity: 1; }
+}
+
+.insight-particle {
+  transform-origin: center;
+  opacity: 0;
+}
+.insight-particle-0 {
+  animation: insight-particle-0 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.insight-particle-1 {
+  animation: insight-particle-1 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: 0.05s;
+}
+.insight-particle-2 {
+  animation: insight-particle-2 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: 0.1s;
+}
+
+@keyframes insight-particle-0 {
+  0% { transform: rotate(0deg) translateX(92px); opacity: 0; }
+  10% { opacity: 1; }
+  50% { transform: rotate(200deg) translateX(92px); opacity: 1; }
+  75% { transform: translate(0, 0) scale(0.7); opacity: 1; }
+  100% { transform: translate(0, 0) scale(0); opacity: 0; }
+}
+@keyframes insight-particle-1 {
+  0% { transform: rotate(120deg) translateX(70px); opacity: 0; }
+  10% { opacity: 1; }
+  50% { transform: rotate(320deg) translateX(70px); opacity: 1; }
+  75% { transform: translate(0, 0) scale(0.7); opacity: 1; }
+  100% { transform: translate(0, 0) scale(0); opacity: 0; }
+}
+@keyframes insight-particle-2 {
+  0% { transform: rotate(240deg) translateX(48px); opacity: 0; }
+  10% { opacity: 1; }
+  50% { transform: rotate(440deg) translateX(48px); opacity: 1; }
+  75% { transform: translate(0, 0) scale(0.7); opacity: 1; }
+  100% { transform: translate(0, 0) scale(0); opacity: 0; }
+}
+
+.insight-lens-group {
+  transform-origin: center;
+  opacity: 0;
+  animation: insight-lens-open 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.6s forwards;
+}
+@keyframes insight-lens-open {
+  0% { transform: scale(0); opacity: 0; }
+  60% { transform: scale(1.12); opacity: 1; }
+  80% { transform: scale(0.96); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.insight-lens-ring {
+  animation: insight-lens-pulse 1.6s ease-in-out 0.9s infinite;
+}
+@keyframes insight-lens-pulse {
+  0%, 100% { stroke-opacity: 0.9; }
+  50% { stroke-opacity: 0.45; }
+}
+.insight-lens-fill {
+  opacity: 0.6;
+}
+.insight-scan {
+  opacity: 0;
+  animation: insight-scan 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.75s forwards;
+}
+@keyframes insight-scan {
+  0% { transform: translateX(-26px); opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { transform: translateX(26px); opacity: 0; }
+}
+
+/* Kubi chat: keep a clearly visible keyboard focus ring on the input and Send. */
+.kubi-chat-input:focus-visible,
+.kubi-chat-send:focus-visible {
+  outline: 2px solid #b7a6f6;
+  outline-offset: 2px;
+}
+

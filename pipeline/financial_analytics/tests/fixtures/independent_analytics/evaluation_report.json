@@ -1,0 +1,402 @@
+{
+  "dataset": "KubIQ Independent Analytics Benchmark",
+  "dataset_version": "1.0",
+  "synthetic": true,
+  "totals": {
+    "profiles": 8,
+    "transactions": 54,
+    "profiles_passed": 8,
+    "profiles_failed": 0,
+    "engine_errors": 0
+  },
+  "metrics": {
+    "true_positives": 7,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0
+  },
+  "evidence": {
+    "valid_insights": 7,
+    "invalid_evidence_insights": 0,
+    "empty_evidence_insights": 0
+  },
+  "negative_control": {
+    "profile_id": "P08",
+    "clean": true,
+    "actual_insights": []
+  },
+  "profile_results": [
+    {
+      "profile_id": "P01",
+      "description": "Electricity bill rises substantially after three stable bills.",
+      "input_transactions": 4,
+      "expected_insights": [
+        "BILL_INCREASE"
+      ],
+      "actual_insights": [
+        "BILL_INCREASE"
+      ],
+      "true_positives": [
+        "BILL_INCREASE"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "passed": true,
+      "engine_summary": {
+        "input_transactions": 4,
+        "processed_transactions": 4,
+        "primary_transactions": 4,
+        "recurring_series": 1,
+        "anomalies": 1,
+        "insights": 1
+      },
+      "insight_details": [
+        {
+          "kind": "BILL_INCREASE",
+          "text": "Tata_Power bill for 2026-04 is 70% higher than the median of the previous 3 bills.",
+          "evidence_transaction_ids": [
+            "P01_ELECTRICITY_04",
+            "P01_ELECTRICITY_03",
+            "P01_ELECTRICITY_02",
+            "P01_ELECTRICITY_01"
+          ]
+        }
+      ],
+      "evidence_validation": [
+        {
+          "kind": "BILL_INCREASE",
+          "valid": true,
+          "evidence_ids": [
+            "P01_ELECTRICITY_04",
+            "P01_ELECTRICITY_03",
+            "P01_ELECTRICITY_02",
+            "P01_ELECTRICITY_01"
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "profile_id": "P02",
+      "description": "An unusually large food transaction compared with prior food spending.",
+      "input_transactions": 7,
+      "expected_insights": [
+        "UNUSUAL_SPEND"
+      ],
+      "actual_insights": [
+        "UNUSUAL_SPEND"
+      ],
+      "true_positives": [
+        "UNUSUAL_SPEND"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "passed": true,
+      "engine_summary": {
+        "input_transactions": 7,
+        "processed_transactions": 7,
+        "primary_transactions": 7,
+        "recurring_series": 0,
+        "anomalies": 1,
+        "insights": 1
+      },
+      "insight_details": [
+        {
+          "kind": "UNUSUAL_SPEND",
+          "text": "Swiggy charged \u20b91,400 on 2026-02-10, about 7x the median of 6 other Food transactions (\u20b9200).",
+          "evidence_transaction_ids": [
+            "P02_FOOD_SPIKE",
+            "P02_FOOD_06",
+            "P02_FOOD_05",
+            "P02_FOOD_04",
+            "P02_FOOD_03",
+            "P02_FOOD_02",
+            "P02_FOOD_01"
+          ]
+        }
+      ],
+      "evidence_validation": [
+        {
+          "kind": "UNUSUAL_SPEND",
+          "valid": true,
+          "evidence_ids": [
+            "P02_FOOD_SPIKE",
+            "P02_FOOD_06",
+            "P02_FOOD_05",
+            "P02_FOOD_04",
+            "P02_FOOD_03",
+            "P02_FOOD_02",
+            "P02_FOOD_01"
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "profile_id": "P03",
+      "description": "A high-value first transaction at a new merchant.",
+      "input_transactions": 7,
+      "expected_insights": [
+        "UNUSUAL_SPEND"
+      ],
+      "actual_insights": [
+        "UNUSUAL_SPEND"
+      ],
+      "true_positives": [
+        "UNUSUAL_SPEND"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "passed": true,
+      "engine_summary": {
+        "input_transactions": 7,
+        "processed_transactions": 7,
+        "primary_transactions": 7,
+        "recurring_series": 0,
+        "anomalies": 1,
+        "insights": 1
+      },
+      "insight_details": [
+        {
+          "kind": "UNUSUAL_SPEND",
+          "text": "First charge from Luxury_Store: \u20b92,500 on 2026-04-15.",
+          "evidence_transaction_ids": [
+            "P03_NEW_MERCHANT"
+          ]
+        }
+      ],
+      "evidence_validation": [
+        {
+          "kind": "UNUSUAL_SPEND",
+          "valid": true,
+          "evidence_ids": [
+            "P03_NEW_MERCHANT"
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "profile_id": "P04",
+      "description": "An extra subscription charge arrives unusually soon after the normal charge.",
+      "input_transactions": 4,
+      "expected_insights": [
+        "UNUSUAL_SPEND"
+      ],
+      "actual_insights": [
+        "UNUSUAL_SPEND"
+      ],
+      "true_positives": [
+        "UNUSUAL_SPEND"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "passed": true,
+      "engine_summary": {
+        "input_transactions": 4,
+        "processed_transactions": 4,
+        "primary_transactions": 4,
+        "recurring_series": 1,
+        "anomalies": 1,
+        "insights": 1
+      },
+      "insight_details": [
+        {
+          "kind": "UNUSUAL_SPEND",
+          "text": "Cloud_Stream charged twice 7 days apart (\u20b9499 on 2026-03-05, \u20b9499 on 2026-03-12); usual cadence is monthly.",
+          "evidence_transaction_ids": [
+            "P04_STREAM_EXTRA",
+            "P04_STREAM_03"
+          ]
+        }
+      ],
+      "evidence_validation": [
+        {
+          "kind": "UNUSUAL_SPEND",
+          "valid": true,
+          "evidence_ids": [
+            "P04_STREAM_EXTRA",
+            "P04_STREAM_03"
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "profile_id": "P05",
+      "description": "A previously monthly subscription has not appeared for an extended period.",
+      "input_transactions": 4,
+      "expected_insights": [
+        "POSSIBLY_CANCELLED"
+      ],
+      "actual_insights": [
+        "POSSIBLY_CANCELLED"
+      ],
+      "true_positives": [
+        "POSSIBLY_CANCELLED"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "passed": true,
+      "engine_summary": {
+        "input_transactions": 4,
+        "processed_transactions": 4,
+        "primary_transactions": 4,
+        "recurring_series": 1,
+        "anomalies": 0,
+        "insights": 1
+      },
+      "insight_details": [
+        {
+          "kind": "POSSIBLY_CANCELLED",
+          "text": "No Music_Plus charge since 2026-03-05; the next one was expected around 2026-04-05.",
+          "evidence_transaction_ids": [
+            "P05_MUSIC_03",
+            "P05_MUSIC_02",
+            "P05_MUSIC_01"
+          ]
+        }
+      ],
+      "evidence_validation": [
+        {
+          "kind": "POSSIBLY_CANCELLED",
+          "valid": true,
+          "evidence_ids": [
+            "P05_MUSIC_03",
+            "P05_MUSIC_02",
+            "P05_MUSIC_01"
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "profile_id": "P06",
+      "description": "A subscription has accumulated six monthly charges.",
+      "input_transactions": 6,
+      "expected_insights": [
+        "FORGOTTEN_SUBSCRIPTION"
+      ],
+      "actual_insights": [
+        "FORGOTTEN_SUBSCRIPTION"
+      ],
+      "true_positives": [
+        "FORGOTTEN_SUBSCRIPTION"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "passed": true,
+      "engine_summary": {
+        "input_transactions": 6,
+        "processed_transactions": 6,
+        "primary_transactions": 6,
+        "recurring_series": 1,
+        "anomalies": 0,
+        "insights": 1
+      },
+      "insight_details": [
+        {
+          "kind": "FORGOTTEN_SUBSCRIPTION",
+          "text": "Video_Club recurs monthly at \u20b9199 (6 charges so far, about \u20b92,388 a year). Review whether you still use it.",
+          "evidence_transaction_ids": [
+            "P06_VIDEO_06",
+            "P06_VIDEO_05",
+            "P06_VIDEO_04",
+            "P06_VIDEO_03",
+            "P06_VIDEO_02",
+            "P06_VIDEO_01"
+          ]
+        }
+      ],
+      "evidence_validation": [
+        {
+          "kind": "FORGOTTEN_SUBSCRIPTION",
+          "valid": true,
+          "evidence_ids": [
+            "P06_VIDEO_06",
+            "P06_VIDEO_05",
+            "P06_VIDEO_04",
+            "P06_VIDEO_03",
+            "P06_VIDEO_02",
+            "P06_VIDEO_01"
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "profile_id": "P07",
+      "description": "Food spending increases by 75 percent between consecutive months.",
+      "input_transactions": 4,
+      "expected_insights": [
+        "TOP_CATEGORY_SHIFT"
+      ],
+      "actual_insights": [
+        "TOP_CATEGORY_SHIFT"
+      ],
+      "true_positives": [
+        "TOP_CATEGORY_SHIFT"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "passed": true,
+      "engine_summary": {
+        "input_transactions": 4,
+        "processed_transactions": 4,
+        "primary_transactions": 4,
+        "recurring_series": 0,
+        "anomalies": 0,
+        "insights": 1
+      },
+      "insight_details": [
+        {
+          "kind": "TOP_CATEGORY_SHIFT",
+          "text": "Food spending in 2026-05 is 75% higher than in 2026-04 (\u20b93,500 vs \u20b92,000).",
+          "evidence_transaction_ids": [
+            "P07_FOOD_CUR_2",
+            "P07_FOOD_CUR_1",
+            "P07_FOOD_PREV_2",
+            "P07_FOOD_PREV_1"
+          ]
+        }
+      ],
+      "evidence_validation": [
+        {
+          "kind": "TOP_CATEGORY_SHIFT",
+          "valid": true,
+          "evidence_ids": [
+            "P07_FOOD_CUR_2",
+            "P07_FOOD_CUR_1",
+            "P07_FOOD_PREV_2",
+            "P07_FOOD_PREV_1"
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "profile_id": "P08",
+      "description": "Stable income and ordinary expenses; no unusual event expected.",
+      "input_transactions": 18,
+      "expected_insights": [],
+      "actual_insights": [],
+      "true_positives": [],
+      "false_positives": [],
+      "false_negatives": [],
+      "passed": true,
+      "engine_summary": {
+        "input_transactions": 18,
+        "processed_transactions": 18,
+        "primary_transactions": 18,
+        "recurring_series": 3,
+        "anomalies": 0,
+        "insights": 0
+      },
+      "insight_details": [],
+      "evidence_validation": [],
+      "error": null
+    }
+  ]
+}

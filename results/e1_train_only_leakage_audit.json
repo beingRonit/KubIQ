@@ -1,0 +1,749 @@
+{
+  "audit": "E1 train-only ranked-feature leakage diagnostics",
+  "audit_version": "1.0",
+  "purpose": "Supplement the saved LinearSVC audit; not model selection or performance evaluation.",
+  "dataset_version": "0.10.0",
+  "dataset": "data/stage5_v010_50_final",
+  "split_path": "data\\splits\\e1_split_v2.csv",
+  "split_sha256": "0d78b59e2dde94f94181fbc2dfe6aaf707fd044f4adb26362c525805d7ea7b87",
+  "training_partition": "train",
+  "training_families": 28,
+  "training_emails": 63175,
+  "training_class_support": {
+    "non_transaction": 5341,
+    "transaction": 57834
+  },
+  "training_input_sha256": "fbbd111dcc861ae518c7cfac0be2953f30148c7f828282756f835e5e188234ee",
+  "feature_extraction": {
+    "word_tfidf": "word n-grams (1,2), max_features=50000, min_df=2, sublinear_tf=True",
+    "char_tfidf": "char_wb n-grams (3,5), max_features=50000, min_df=2, sublinear_tf=True",
+    "structural_flags": [
+      "has_amount_pattern",
+      "has_ref_pattern",
+      "has_debit_credit_verb",
+      "has_otp_words",
+      "has_due_or_offer_words",
+      "has_percent_off",
+      "has_url"
+    ],
+    "fit_partition": "train only"
+  },
+  "diagnostic_models_saved": false,
+  "validation_or_test_loaded": false,
+  "models": {
+    "MultinomialNB": {
+      "model": "MultinomialNB",
+      "audit_partition": "train",
+      "fit_scope": "train-only diagnostic; no validation/test feature or label use",
+      "weight_interpretation": "Signed difference in class-conditional log feature probabilities; positive values favor transaction class 1, negative values favor non-transaction class 0.",
+      "top25_positive": [
+        {
+          "feature": "has_ref_pattern",
+          "weight": 8.887679559885848
+        },
+        {
+          "feature": "ref",
+          "weight": 5.719938747144589
+        },
+        {
+          "feature": "bank",
+          "weight": 5.547263285835161
+        },
+        {
+          "feature": "paid",
+          "weight": 5.471473456924811
+        },
+        {
+          "feature": "paid to",
+          "weight": 5.230382536306232
+        },
+        {
+          "feature": "weekstream",
+          "weight": 5.1671572688167675
+        },
+        {
+          "feature": "northstar bank",
+          "weight": 5.1400559122396965
+        },
+        {
+          "feature": "northstar",
+          "weight": 5.1400559122396965
+        },
+        {
+          "feature": "2025 ref",
+          "weight": 5.091296774097168
+        },
+        {
+          "feature": "2026 ref",
+          "weight": 5.0735130680251
+        },
+        {
+          "feature": "river bank",
+          "weight": 5.059539398881259
+        },
+        {
+          "feature": "river",
+          "weight": 5.059539398881259
+        },
+        {
+          "feature": "successful",
+          "weight": 5.047204814717224
+        },
+        {
+          "feature": "bank debit",
+          "weight": 5.046699668373679
+        },
+        {
+          "feature": "debit alert",
+          "weight": 5.046699668373679
+        },
+        {
+          "feature": "sent to",
+          "weight": 5.0269103065568865
+        },
+        {
+          "feature": "complete",
+          "weight": 5.0269103065568865
+        },
+        {
+          "feature": "payment complete",
+          "weight": 5.0269103065568865
+        },
+        {
+          "feature": "sent",
+          "weight": 5.0269103065568865
+        },
+        {
+          "feature": "receipt",
+          "weight": 5.017296279241851
+        },
+        {
+          "feature": "ltd on",
+          "weight": 4.9578106104191715
+        },
+        {
+          "feature": "129",
+          "weight": 4.8626747472578575
+        },
+        {
+          "feature": "renewed",
+          "weight": 4.846218784129326
+        },
+        {
+          "feature": "subscription",
+          "weight": 4.840600541955476
+        },
+        {
+          "feature": " ref ",
+          "weight": 4.828985316712514
+        }
+      ],
+      "top25_negative": [
+        {
+          "feature": "has_otp_words",
+          "weight": -8.944636109918019
+        },
+        {
+          "feature": "has_due_or_offer_words",
+          "weight": -8.944636109918019
+        },
+        {
+          "feature": "date",
+          "weight": -7.719384586913214
+        },
+        {
+          "feature": "details",
+          "weight": -7.630452995174913
+        },
+        {
+          "feature": "follow",
+          "weight": -7.627046262774741
+        },
+        {
+          "feature": "transaction details",
+          "weight": -7.619782586623217
+        },
+        {
+          "feature": "details follow",
+          "weight": -7.616405516346158
+        },
+        {
+          "feature": "otp",
+          "weight": -7.379622819324745
+        },
+        {
+          "feature": "be",
+          "weight": -7.216768388299085
+        },
+        {
+          "feature": "not be",
+          "weight": -7.178629783360492
+        },
+        {
+          "feature": "declined",
+          "weight": -7.126681041431414
+        },
+        {
+          "feature": "statement",
+          "weight": -6.982818828182644
+        },
+        {
+          "feature": "te: ",
+          "weight": -6.950930601039534
+        },
+        {
+          "feature": "dat",
+          "weight": -6.950930601039534
+        },
+        {
+          "feature": "te:",
+          "weight": -6.950930601039534
+        },
+        {
+          "feature": "date:",
+          "weight": -6.950930601039534
+        },
+        {
+          "feature": "ate:",
+          "weight": -6.950930601039534
+        },
+        {
+          "feature": "ate: ",
+          "weight": -6.950930601039534
+        },
+        {
+          "feature": "date",
+          "weight": -6.950930601039534
+        },
+        {
+          "feature": "follow this",
+          "weight": -6.934863997508499
+        },
+        {
+          "feature": "otp for",
+          "weight": -6.931940377259101
+        },
+        {
+          "feature": "share",
+          "weight": -6.915307886192686
+        },
+        {
+          "feature": "det",
+          "weight": -6.895818030843119
+        },
+        {
+          "feature": " det",
+          "weight": -6.895818030843119
+        },
+        {
+          "feature": " deta",
+          "weight": -6.887964411415324
+        }
+      ],
+      "ranked_identifier_or_debug_matches": [],
+      "ranked_domain_suffix_matches": [],
+      "ranked_generator_like_features": [],
+      "ranked_sender_brand_matches": [
+        "Northstar Bank",
+        "River Bank",
+        "WeekStream"
+      ],
+      "limitations": [
+        "Ranked feature inspection is not an exhaustive token, metadata, or template leakage audit.",
+        "Correlated TF-IDF features are diagnostic signals and do not establish causality."
+      ]
+    },
+    "LogisticRegression": {
+      "model": "LogisticRegression",
+      "audit_partition": "train",
+      "fit_scope": "train-only diagnostic; no validation/test feature or label use",
+      "weight_interpretation": "Signed linear coefficient for class 1 versus class 0; positive values favor transaction class 1, negative values favor non-transaction class 0.",
+      "top25_positive": [
+        {
+          "feature": "has_ref_pattern",
+          "weight": 6.197443022953756
+        },
+        {
+          "feature": "has_amount_pattern",
+          "weight": 1.5985804973197069
+        },
+        {
+          "feature": "order",
+          "weight": 1.4485815930607417
+        },
+        {
+          "feature": "subscription",
+          "weight": 1.1766348555868418
+        },
+        {
+          "feature": "renewed",
+          "weight": 1.160293733003923
+        },
+        {
+          "feature": "has_debit_credit_verb",
+          "weight": 1.1094602158718234
+        },
+        {
+          "feature": "on",
+          "weight": 0.9565023083744846
+        },
+        {
+          "feature": "you for",
+          "weight": 0.8496248115316806
+        },
+        {
+          "feature": "129",
+          "weight": 0.8326185875299763
+        },
+        {
+          "feature": "weekstream",
+          "weight": 0.8310283985120674
+        },
+        {
+          "feature": "thank you",
+          "weight": 0.8090379793312483
+        },
+        {
+          "feature": "thank",
+          "weight": 0.8090379793312483
+        },
+        {
+          "feature": "emi",
+          "weight": 0.8006244779538229
+        },
+        {
+          "feature": "received",
+          "weight": 0.764610521284519
+        },
+        {
+          "feature": "charged",
+          "weight": 0.7487846513226404
+        },
+        {
+          "feature": "credited",
+          "weight": 0.7414891780707356
+        },
+        {
+          "feature": "processed",
+          "weight": 0.737777326552616
+        },
+        {
+          "feature": "receipt",
+          "weight": 0.7227470733148954
+        },
+        {
+          "feature": "invoice",
+          "weight": 0.715767632278322
+        },
+        {
+          "feature": "confirmed",
+          "weight": 0.6934790128957379
+        },
+        {
+          "feature": "order confirmed",
+          "weight": 0.6934790128957379
+        },
+        {
+          "feature": "your subscription",
+          "weight": 0.6871724548259668
+        },
+        {
+          "feature": "renewed on",
+          "weight": 0.6768014102882673
+        },
+        {
+          "feature": "129 00",
+          "weight": 0.6697694452350882
+        },
+        {
+          "feature": "ren",
+          "weight": 0.6640011015064147
+        }
+      ],
+      "top25_negative": [
+        {
+          "feature": "has_due_or_offer_words",
+          "weight": -4.048962108095968
+        },
+        {
+          "feature": "be",
+          "weight": -3.166129509557935
+        },
+        {
+          "feature": "transaction",
+          "weight": -2.9500855167365096
+        },
+        {
+          "feature": "has_otp_words",
+          "weight": -2.921806071158858
+        },
+        {
+          "feature": "not be",
+          "weight": -2.7600528855773296
+        },
+        {
+          "feature": "will",
+          "weight": -2.3832200487439152
+        },
+        {
+          "feature": "declined",
+          "weight": -2.378813336691448
+        },
+        {
+          "feature": "date",
+          "weight": -2.2189030140803605
+        },
+        {
+          "feature": "ed.",
+          "weight": -1.8543465858015393
+        },
+        {
+          "feature": "ed. ",
+          "weight": -1.8543465858015393
+        },
+        {
+          "feature": "transaction failed",
+          "weight": -1.720461373686634
+        },
+        {
+          "feature": "failed",
+          "weight": -1.720461373686634
+        },
+        {
+          "feature": "your upi",
+          "weight": -1.720461373686634
+        },
+        {
+          "feature": "be completed",
+          "weight": -1.6139499438261706
+        },
+        {
+          "feature": "completed no",
+          "weight": -1.6139499438261706
+        },
+        {
+          "feature": "no amount",
+          "weight": -1.58518186808717
+        },
+        {
+          "feature": " be ",
+          "weight": -1.5337063144406866
+        },
+        {
+          "feature": "could not",
+          "weight": -1.5279913312428
+        },
+        {
+          "feature": "could",
+          "weight": -1.5279913312428
+        },
+        {
+          "feature": "nsa",
+          "weight": -1.5177091766105575
+        },
+        {
+          "feature": "ansa",
+          "weight": -1.5116571538293233
+        },
+        {
+          "feature": "ransa",
+          "weight": -1.5116571538293233
+        },
+        {
+          "feature": "be ",
+          "weight": -1.5016802433742507
+        },
+        {
+          "feature": "sac",
+          "weight": -1.4989336227861256
+        },
+        {
+          "feature": "act",
+          "weight": -1.490184146276547
+        }
+      ],
+      "ranked_identifier_or_debug_matches": [],
+      "ranked_domain_suffix_matches": [],
+      "ranked_generator_like_features": [],
+      "ranked_sender_brand_matches": [
+        "WeekStream"
+      ],
+      "limitations": [
+        "Ranked feature inspection is not an exhaustive token, metadata, or template leakage audit.",
+        "Correlated TF-IDF features are diagnostic signals and do not establish causality."
+      ]
+    },
+    "LinearSVC": {
+      "model": "LinearSVC",
+      "audit_partition": "train",
+      "fit_scope": "preserved audit from frozen validation selection; fitted on train only",
+      "weight_interpretation": "Average coefficient weights across calibrated LinearSVC estimators; ranked weights are diagnostic, not causal explanations.",
+      "top25_positive": [
+        {
+          "feature": "has_ref_pattern",
+          "weight": 0.631367012703995
+        },
+        {
+          "feature": "has_amount_pattern",
+          "weight": 0.30004947026536016
+        },
+        {
+          "feature": "order",
+          "weight": 0.2985447417040021
+        },
+        {
+          "feature": "on",
+          "weight": 0.21632402210878146
+        },
+        {
+          "feature": "transfer",
+          "weight": 0.21426378641277152
+        },
+        {
+          "feature": "complete html",
+          "weight": 0.2079183626350646
+        },
+        {
+          "feature": "credited",
+          "weight": 0.19488159534003832
+        },
+        {
+          "feature": "333 bill",
+          "weight": 0.1940525669569421
+        },
+        {
+          "feature": "completed html",
+          "weight": 0.18841185542354175
+        },
+        {
+          "feature": "invoice html",
+          "weight": 0.18681315670299417
+        },
+        {
+          "feature": "bill",
+          "weight": 0.18161169884928693
+        },
+        {
+          "feature": "renewed",
+          "weight": 0.16827210503028386
+        },
+        {
+          "feature": "invoice",
+          "weight": 0.1645231572419011
+        },
+        {
+          "feature": "333 order",
+          "weight": 0.16305333554061752
+        },
+        {
+          "feature": "has_debit_credit_verb",
+          "weight": 0.15605112371884197
+        },
+        {
+          "feature": "subscription",
+          "weight": 0.15405675025006235
+        },
+        {
+          "feature": "you for",
+          "weight": 0.15259826796222928
+        },
+        {
+          "feature": "processed",
+          "weight": 0.15196159236782844
+        },
+        {
+          "feature": "bank",
+          "weight": 0.1506434788885117
+        },
+        {
+          "feature": "transfer completed",
+          "weight": 0.14689235190063782
+        },
+        {
+          "feature": "re span",
+          "weight": 0.14607678236430113
+        },
+        {
+          "feature": "your freshkart",
+          "weight": 0.14548855146563222
+        },
+        {
+          "feature": "order invoice",
+          "weight": 0.14548855146563222
+        },
+        {
+          "feature": "freshkart order",
+          "weight": 0.14548855146563222
+        },
+        {
+          "feature": "receipt",
+          "weight": 0.14521970553642288
+        }
+      ],
+      "top25_negative": [
+        {
+          "feature": "has_due_or_offer_words",
+          "weight": -0.8541854098838173
+        },
+        {
+          "feature": "be",
+          "weight": -0.8390954089728634
+        },
+        {
+          "feature": "not be",
+          "weight": -0.7344835480839512
+        },
+        {
+          "feature": "will",
+          "weight": -0.6140661747887036
+        },
+        {
+          "feature": "failed html",
+          "weight": -0.5768233125380635
+        },
+        {
+          "feature": "date",
+          "weight": -0.5409323003761991
+        },
+        {
+          "feature": "has_otp_words",
+          "weight": -0.5307967054461619
+        },
+        {
+          "feature": "333 date",
+          "weight": -0.5154240567972715
+        },
+        {
+          "feature": "declined",
+          "weight": -0.5057665546795443
+        },
+        {
+          "feature": "transaction",
+          "weight": -0.505363762540605
+        },
+        {
+          "feature": "failed",
+          "weight": -0.49478509843418755
+        },
+        {
+          "feature": "transaction failed",
+          "weight": -0.49478509843418755
+        },
+        {
+          "feature": "your upi",
+          "weight": -0.49478509843418755
+        },
+        {
+          "feature": " be ",
+          "weight": -0.39134110067301925
+        },
+        {
+          "feature": "be ",
+          "weight": -0.381287763080068
+        },
+        {
+          "feature": "ed.",
+          "weight": -0.3781353028185388
+        },
+        {
+          "feature": "ed. ",
+          "weight": -0.3781353028185388
+        },
+        {
+          "feature": "be completed",
+          "weight": -0.3655889951728099
+        },
+        {
+          "feature": "completed no",
+          "weight": -0.3655889951728099
+        },
+        {
+          "feature": "initiated",
+          "weight": -0.3490304834421511
+        },
+        {
+          "feature": "payment declined",
+          "weight": -0.3478158981555046
+        },
+        {
+          "feature": "will not",
+          "weight": -0.3478158981555046
+        },
+        {
+          "feature": "no amount",
+          "weight": -0.34426954123418235
+        },
+        {
+          "feature": "could",
+          "weight": -0.3306550199504616
+        },
+        {
+          "feature": "could not",
+          "weight": -0.3306550199504616
+        }
+      ],
+      "ranked_identifier_or_debug_matches": [],
+      "ranked_domain_suffix_matches": [],
+      "ranked_generator_like_features": [
+        "failed html",
+        "333 date",
+        "complete html",
+        "333 bill",
+        "completed html",
+        "invoice html",
+        "333 order",
+        "your freshkart",
+        "freshkart order"
+      ],
+      "ranked_sender_brand_matches": [
+        "Freshkart"
+      ],
+      "limitations": [
+        "Reused from the saved train-fit validation-selection audit; not refit here.",
+        "Ranked feature inspection is not an exhaustive token, metadata, or template leakage audit.",
+        "Correlated TF-IDF features are diagnostic signals and do not establish causality."
+      ]
+    }
+  },
+  "cross_model_findings": {
+    "identifier_or_debug_features_in_ranked_top25": {
+      "MultinomialNB": [],
+      "LogisticRegression": [],
+      "LinearSVC": []
+    },
+    "domain_suffix_features_in_ranked_top25": {
+      "MultinomialNB": [],
+      "LogisticRegression": [],
+      "LinearSVC": []
+    },
+    "generator_like_features_in_ranked_top25": {
+      "MultinomialNB": [],
+      "LogisticRegression": [],
+      "LinearSVC": [
+        "failed html",
+        "333 date",
+        "complete html",
+        "333 bill",
+        "completed html",
+        "invoice html",
+        "333 order",
+        "your freshkart",
+        "freshkart order"
+      ]
+    },
+    "sender_brand_names_in_ranked_top25": {
+      "MultinomialNB": [
+        "Northstar Bank",
+        "River Bank",
+        "WeekStream"
+      ],
+      "LogisticRegression": [
+        "WeekStream"
+      ],
+      "LinearSVC": [
+        "Freshkart"
+      ]
+    },
+    "interpretation": "An empty ranked-match list means no matching token appeared in these top-25 lists; it does not establish absence elsewhere in the vocabulary or metadata."
+  }
+}

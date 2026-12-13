@@ -1,0 +1,44 @@
+merchant_norm,split,seed,generator_version,source_dataset,train_ratio,validation_ratio,test_ratio
+ACME TECH,validation,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+AMIT DAS,test,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+BITECLUB,validation,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+BRIGHT POWER,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+BUYHUB,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+CABGO,validation,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+CAREPOINT,validation,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+CARTLANE,test,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+CITYWATER,test,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+CLOUDPLUS,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+DAILYBASKET,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+FESTIVE MARKET,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+FOODIE,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+FREELANCE PROJECT,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+FRESHKART,test,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+GREENMART,test,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+HOMEHARBOR,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+KARTHIK IYER,test,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+LENDWISE,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+MEALBOX,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+MEERA PILLAI,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+MEGASTORE,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+METROGRID,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+NETCONNECT,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+NOVAMARKET,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+OWN ACCOUNTS,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+PANTRYLANE,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+PRIYA NAIR,validation,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+QUARTERTEL,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+QUICKLOAN,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+RAHUL SHARMA,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+RAILNEST,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+READCLOUD,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+RIDEFLOW,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+SHOPNEST,validation,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+SKYROUTE,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+STREAMBOX,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+SUNITA ROY,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+SUREHARBOR,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+TELESTAR,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+TRIPTRAIL,test,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+TUNESPHERE,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
+WEEKSTREAM,train,42,0.10.0,stage5_v010_50_final,0.70,0.15,0.15
